@@ -1920,28 +1920,6 @@
 		)
 		(uuid "3380c3f5-71b9-40fe-9676-82da8999d2b4")
 	)
-	(text_box "se pueden mirar otros mosfets para simplificar\n"
-		(exclude_from_sim no)
-		(at 335.28 72.39 0)
-		(size 25.4 10.922)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 150 1)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "401c1b12-4675-4ac4-912d-1588e8c4b999")
-	)
 	(text_box "Encedemos bomba con nivel alto 3.3V"
 		(exclude_from_sim no)
 		(at 69.85 104.648 0)
@@ -1964,9 +1942,9 @@
 		)
 		(uuid "a8ee7fc2-7e2b-46ba-b98c-71e30ac50166")
 	)
-	(text_box "se pueden mirar otros mosfets para simplificar\n"
+	(text_box "usamos pines 1 o 4, 2 y 3\n"
 		(exclude_from_sim no)
-		(at 179.07 157.48 0)
+		(at 160.02 91.948 0)
 		(size 25.4 10.922)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -1984,7 +1962,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "c200180b-2890-41b2-901a-5b4954ce29f2")
+		(uuid "c7709546-64e1-46ff-8988-00dad3f85263")
 	)
 	(text_box "Encedemos bomba con nivel alto 3.3V"
 		(exclude_from_sim no)
@@ -2008,28 +1986,6 @@
 		)
 		(uuid "e286994c-7559-4010-bb07-8701826c25ff")
 	)
-	(text_box "se pueden mirar otros mosfets para simplificar\n"
-		(exclude_from_sim no)
-		(at 151.13 61.468 0)
-		(size 25.4 10.922)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(fill
-			(type color)
-			(color 255 255 150 1)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "e421bc46-d52a-4b97-b6cf-926fb07b8185")
-	)
 	(junction
 		(at 320.04 64.77)
 		(diameter 0)
@@ -2037,7 +1993,7 @@
 		(uuid "07ce8564-eebe-4292-a013-98f547a97b68")
 	)
 	(junction
-		(at 138.43 96.52)
+		(at 140.97 96.52)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0c3cebb4-7667-440c-b0b8-8739703e0730")
@@ -2103,10 +2059,22 @@
 		(uuid "63be92bb-0530-4798-bdfd-e40eec7a1a7a")
 	)
 	(junction
+		(at 322.58 97.79)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "65742544-de87-432e-b4e5-ceebf7333ff7")
+	)
+	(junction
 		(at 118.11 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6ded71d7-e087-4383-bdf0-920a73a31a3c")
+	)
+	(junction
+		(at 130.81 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "72af7d96-a9cc-43f8-890f-c2a868cd54ec")
 	)
 	(junction
 		(at 93.98 203.2)
@@ -2121,6 +2089,12 @@
 		(uuid "829b25b4-2212-4910-b402-f91007c0beba")
 	)
 	(junction
+		(at 146.05 215.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8d5e03b2-f779-4e9c-8b17-59004f3eb912")
+	)
+	(junction
 		(at 143.51 208.28)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2133,7 +2107,7 @@
 		(uuid "9d8adb23-d590-44ce-bff0-adf4691f3273")
 	)
 	(junction
-		(at 153.67 215.9)
+		(at 156.21 215.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a29ebb73-5bc6-4bc4-bb30-e9da74532e53")
@@ -2217,7 +2191,7 @@
 		(uuid "ec7e6e68-d1e5-410c-9171-d888b7692e90")
 	)
 	(junction
-		(at 330.2 97.79)
+		(at 332.74 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f0a87746-8acb-4343-b277-83a3a89d9103")
@@ -2322,16 +2296,6 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 231.14) (xy 153.67 231.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18c45001-8c9f-49ab-9048-cafacb387553")
-	)
-	(wire
-		(pts
 			(xy 102.87 203.2) (xy 104.14 203.2)
 		)
 		(stroke
@@ -2342,7 +2306,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 231.14) (xy 153.67 246.38)
+			(xy 156.21 231.14) (xy 156.21 245.11)
 		)
 		(stroke
 			(width 0)
@@ -2409,16 +2373,6 @@
 			(type default)
 		)
 		(uuid "2fdc980b-2681-4f58-a5f8-d2ba8d95f903")
-	)
-	(wire
-		(pts
-			(xy 156.21 228.6) (xy 153.67 228.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "32281bd6-cde3-48f2-a4c3-786084d4a70f")
 	)
 	(wire
 		(pts
@@ -2502,7 +2456,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 111.76) (xy 138.43 127)
+			(xy 140.97 111.76) (xy 140.97 127)
 		)
 		(stroke
 			(width 0)
@@ -2552,7 +2506,7 @@
 	)
 	(wire
 		(pts
-			(xy 317.5 97.79) (xy 330.2 97.79)
+			(xy 317.5 97.79) (xy 322.58 97.79)
 		)
 		(stroke
 			(width 0)
@@ -2589,16 +2543,6 @@
 			(type default)
 		)
 		(uuid "5e13e735-9438-4612-8601-e41263648523")
-	)
-	(wire
-		(pts
-			(xy 138.43 96.52) (xy 156.21 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "603284c3-e76c-4230-a2df-47bc36950894")
 	)
 	(wire
 		(pts
@@ -2642,16 +2586,6 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 215.9) (xy 171.45 215.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b3a15f8-6ac7-4c39-97d3-8f9fdba5560a")
-	)
-	(wire
-		(pts
 			(xy 124.46 195.58) (xy 133.35 195.58)
 		)
 		(stroke
@@ -2659,6 +2593,16 @@
 			(type default)
 		)
 		(uuid "7006fdd7-3d2c-43b5-bd44-780e2143cd8b")
+	)
+	(wire
+		(pts
+			(xy 146.05 215.9) (xy 171.45 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72d99eae-cf05-4a84-a859-f8e91f2efe70")
 	)
 	(wire
 		(pts
@@ -2732,26 +2676,6 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 97.79) (xy 347.98 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8844bda6-a850-4447-957f-eda2138bd9a9")
-	)
-	(wire
-		(pts
-			(xy 332.74 113.03) (xy 330.2 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "88b1a75c-6c47-4176-9d21-fec489da9143")
-	)
-	(wire
-		(pts
 			(xy 133.35 176.53) (xy 133.35 182.88)
 		)
 		(stroke
@@ -2762,7 +2686,7 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 110.49) (xy 330.2 97.79)
+			(xy 332.74 110.49) (xy 332.74 97.79)
 		)
 		(stroke
 			(width 0)
@@ -2852,7 +2776,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 96.52) (xy 138.43 96.52)
+			(xy 125.73 96.52) (xy 156.21 96.52)
 		)
 		(stroke
 			(width 0)
@@ -2952,16 +2876,6 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 111.76) (xy 138.43 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "baf013fe-a467-407e-ba94-6b5f802381d4")
-	)
-	(wire
-		(pts
 			(xy 322.58 90.17) (xy 325.12 90.17)
 		)
 		(stroke
@@ -3012,17 +2926,7 @@
 	)
 	(wire
 		(pts
-			(xy 332.74 110.49) (xy 330.2 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8337efd-64fe-4f89-b8e8-3127b30de476")
-	)
-	(wire
-		(pts
-			(xy 153.67 228.6) (xy 153.67 215.9)
+			(xy 156.21 228.6) (xy 156.21 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3042,7 +2946,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 109.22) (xy 138.43 96.52)
+			(xy 140.97 109.22) (xy 140.97 96.52)
 		)
 		(stroke
 			(width 0)
@@ -3132,6 +3036,16 @@
 	)
 	(wire
 		(pts
+			(xy 322.58 97.79) (xy 347.98 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6a89881-ecd3-4ffe-8df4-41c00d26b2f7")
+	)
+	(wire
+		(pts
 			(xy 110.49 96.52) (xy 111.76 96.52)
 		)
 		(stroke
@@ -3152,7 +3066,7 @@
 	)
 	(wire
 		(pts
-			(xy 330.2 113.03) (xy 330.2 128.27)
+			(xy 332.74 113.03) (xy 332.74 127)
 		)
 		(stroke
 			(width 0)
@@ -3222,16 +3136,6 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 109.22) (xy 138.43 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f5bd22fb-1d7b-401e-b95c-4061c95d299d")
-	)
-	(wire
-		(pts
 			(xy 171.45 215.9) (xy 171.45 228.6)
 		)
 		(stroke
@@ -3242,7 +3146,7 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 215.9) (xy 153.67 215.9)
+			(xy 140.97 215.9) (xy 146.05 215.9)
 		)
 		(stroke
 			(width 0)
@@ -3619,7 +3523,7 @@
 	)
 	(symbol
 		(lib_id "VCU_H11G-altium-import:GND_POWER_GROUND")
-		(at 138.43 127 0)
+		(at 140.97 127 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3629,7 +3533,7 @@
 		(dnp no)
 		(uuid "1771a324-f464-4885-92dd-0185891a5f40")
 		(property "Reference" "#PWR0206"
-			(at 138.43 127 0)
+			(at 140.97 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3640,7 +3544,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 138.43 133.35 0)
+			(at 140.97 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3650,7 +3554,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 138.43 127 0)
+			(at 140.97 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3660,7 +3564,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 138.43 127 0)
+			(at 140.97 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3670,7 +3574,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 138.43 127 0)
+			(at 140.97 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5018,7 +4922,7 @@
 	)
 	(symbol
 		(lib_id "VCU_H11G-altium-import:GND_POWER_GROUND")
-		(at 153.67 246.38 0)
+		(at 156.21 245.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5028,7 +4932,7 @@
 		(dnp no)
 		(uuid "45656078-772f-4418-a242-b97251add2c3")
 		(property "Reference" "#PWR0208"
-			(at 153.67 246.38 0)
+			(at 156.21 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5039,7 +4943,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 153.67 252.73 0)
+			(at 156.21 251.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5049,7 +4953,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 153.67 246.38 0)
+			(at 156.21 245.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5059,7 +4963,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 246.38 0)
+			(at 156.21 245.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5069,7 +4973,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 153.67 246.38 0)
+			(at 156.21 245.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5263,7 +5167,7 @@
 	)
 	(symbol
 		(lib_id "VCU_H11G-altium-import:GND_POWER_GROUND")
-		(at 330.2 128.27 0)
+		(at 322.58 107.95 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5271,9 +5175,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "4e1bf78a-c6e1-4080-aad4-040a59b4a617")
-		(property "Reference" "#PWR0213"
-			(at 330.2 128.27 0)
+		(uuid "4b2c5e3f-4915-48ee-9c74-a29d9e405760")
+		(property "Reference" "#PWR0216"
+			(at 322.58 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5284,7 +5188,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 330.2 134.62 0)
+			(at 322.58 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5294,7 +5198,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 330.2 128.27 0)
+			(at 322.58 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5304,7 +5208,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 330.2 128.27 0)
+			(at 322.58 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5314,7 +5218,534 @@
 			)
 		)
 		(property "Description" ""
-			(at 330.2 128.27 0)
+			(at 322.58 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "bb904209-1257-40c0-a957-94032ae1c721")
+		)
+		(instances
+			(project "VCU H12"
+				(path "/e2069ca5-8c6f-44b9-8779-a09e413ab832/c7db247b-47de-49e8-b197-d50329bd7ce4"
+					(reference "#PWR0216")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Celestial Altium Library - altium_library:Resistor")
+		(at 130.81 101.6 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4db514e5-0af6-4bf0-ac6d-65f421c6a3f9")
+		(property "Reference" "R163"
+			(at 131.826 101.346 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "${ALTIUM_VALUE}"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "VCU_H11G-import-fps:RES 0603_1608"
+			(at 130.81 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 330 OHM 1% 1/10W 0603"
+			(at 130.81 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PART NUMBER" "CRGCQ0603F330R"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "ALTIUM_VALUE" "10kOhms"
+			(at 131.826 103.886 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "COMPONENTLINK1DESCRIPTION" "Datasheet"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "COMPONENTLINK1URL" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773204-3&DocType=DS&DocLang=English"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "COMPONENTLINK2DESCRIPTION" "DigiKey Link"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "COMPONENTLINK2URL" "https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CRGCQ0603F330R/8576284"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "COMPOSITION" "Thick Film"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "DEVICE PACKAGE" "0603 (1608 Metric)"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "FEATURES" "Automotive AEC-Q200, Moisture Resistant"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "HEIGHT - SEATED (MAX)" "0.022\" (0.55mm)"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "LASTUPDATED" "19/09/2022 13:21:15"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "LIFECYCLE STATUS" "Active"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "MANUFACTURER" "TE Connectivity Passive Product"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "MINIMUM ORDER" "1"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "NUMBER OF TERMINATIONS" "2"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "OPERATING TEMPERATURE" "-55°C ~ 155°C"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "PACKAGE / CASE" "0603 (1608 Metric)"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "PACKAGING" "CutTape"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "PARTID" "24001"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "PART STATUS" "Active"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "POWER (WATTS)" "0.1W, 1/10W"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "PRICE" "0.01"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "RATINGS" "AEC-Q200"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "RESISTANCE" "330 Ohms"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "SERIES" "CRGCQ"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "SIZE / DIMENSION" "0.063\" L x 0.031\" W (1.60mm x 0.80mm)"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "SUPPLIER 1" "DigiKey"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "SUPPLIER PART NUMBER 1" "A129682CT-ND"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "SUPPLIER DEVICE PACKAGE" "0603"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "TEMPERATURE COEFFICIENT" "±100ppm/°C"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "TOLERANCE" "±1%"
+			(at 129.794 96.012 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(pin "2"
+			(uuid "6531aeb1-3c63-433d-b38a-6cc2e21d723b")
+		)
+		(pin "1"
+			(uuid "9889a344-260a-4a0a-b129-ef92196c5a87")
+		)
+		(instances
+			(project "VCU H12"
+				(path "/e2069ca5-8c6f-44b9-8779-a09e413ab832/c7db247b-47de-49e8-b197-d50329bd7ce4"
+					(reference "R163")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "VCU_H11G-altium-import:GND_POWER_GROUND")
+		(at 332.74 127 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4e1bf78a-c6e1-4080-aad4-040a59b4a617")
+		(property "Reference" "#PWR0213"
+			(at 332.74 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 332.74 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 332.74 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 332.74 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 332.74 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5495,7 +5926,7 @@
 		(dnp no)
 		(uuid "5bbc2088-6555-41c0-8106-c5052a393e3d")
 		(property "Reference" "D31"
-			(at 127.508 113.03 90)
+			(at 126.238 114.046 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5506,7 +5937,7 @@
 			)
 		)
 		(property "Value" "${PART NUMBER}"
-			(at 127.508 115.57 90)
+			(at 126.238 116.586 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7092,6 +7523,80 @@
 			(project "VCU H12"
 				(path "/e2069ca5-8c6f-44b9-8779-a09e413ab832/c7db247b-47de-49e8-b197-d50329bd7ce4"
 					(reference "R148")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "VCU_H11G-altium-import:GND_POWER_GROUND")
+		(at 146.05 226.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "77bef78c-0f6e-420d-a7c2-d50f101c7159")
+		(property "Reference" "#PWR0224"
+			(at 146.05 226.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 146.05 232.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 146.05 226.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 226.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 146.05 226.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "ce9fc18e-4631-485d-9a20-57231e997a19")
+		)
+		(instances
+			(project "VCU H12"
+				(path "/e2069ca5-8c6f-44b9-8779-a09e413ab832/c7db247b-47de-49e8-b197-d50329bd7ce4"
+					(reference "#PWR0224")
 					(unit 1)
 				)
 			)
@@ -9616,6 +10121,459 @@
 		)
 	)
 	(symbol
+		(lib_id "Celestial Altium Library - altium_library:Resistor")
+		(at 146.05 220.98 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a67ffe1f-8a73-4344-b4ac-777d449cc9cb")
+		(property "Reference" "R165"
+			(at 147.066 220.726 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "${ALTIUM_VALUE}"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "VCU_H11G-import-fps:RES 0603_1608"
+			(at 146.05 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 146.05 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 330 OHM 1% 1/10W 0603"
+			(at 146.05 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PART NUMBER" "CRGCQ0603F330R"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "ALTIUM_VALUE" "10kOhms"
+			(at 147.066 223.266 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "COMPONENTLINK1DESCRIPTION" "Datasheet"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "COMPONENTLINK1URL" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773204-3&DocType=DS&DocLang=English"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "COMPONENTLINK2DESCRIPTION" "DigiKey Link"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "COMPONENTLINK2URL" "https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CRGCQ0603F330R/8576284"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "COMPOSITION" "Thick Film"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "DEVICE PACKAGE" "0603 (1608 Metric)"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "FEATURES" "Automotive AEC-Q200, Moisture Resistant"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "HEIGHT - SEATED (MAX)" "0.022\" (0.55mm)"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "LASTUPDATED" "19/09/2022 13:21:15"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "LIFECYCLE STATUS" "Active"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "MANUFACTURER" "TE Connectivity Passive Product"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "MINIMUM ORDER" "1"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "NUMBER OF TERMINATIONS" "2"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "OPERATING TEMPERATURE" "-55°C ~ 155°C"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "PACKAGE / CASE" "0603 (1608 Metric)"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "PACKAGING" "CutTape"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "PARTID" "24001"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "PART STATUS" "Active"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "POWER (WATTS)" "0.1W, 1/10W"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "PRICE" "0.01"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "RATINGS" "AEC-Q200"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "RESISTANCE" "330 Ohms"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "SERIES" "CRGCQ"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "SIZE / DIMENSION" "0.063\" L x 0.031\" W (1.60mm x 0.80mm)"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "SUPPLIER 1" "DigiKey"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "SUPPLIER PART NUMBER 1" "A129682CT-ND"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "SUPPLIER DEVICE PACKAGE" "0603"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "TEMPERATURE COEFFICIENT" "±100ppm/°C"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "TOLERANCE" "±1%"
+			(at 145.034 215.392 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(pin "2"
+			(uuid "5739c85b-c49a-49b6-8a0c-bd637a5abf91")
+		)
+		(pin "1"
+			(uuid "02220dc7-b15f-4304-9b07-dc39cea8debf")
+		)
+		(instances
+			(project "VCU H12"
+				(path "/e2069ca5-8c6f-44b9-8779-a09e413ab832/c7db247b-47de-49e8-b197-d50329bd7ce4"
+					(reference "R165")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "AO4407A_1")
 		(lib_id "SamacSys_Parts:AO4407A")
 		(at 133.35 63.5 270)
@@ -10220,6 +11178,80 @@
 			(project "VCU H12"
 				(path "/e2069ca5-8c6f-44b9-8779-a09e413ab832/c7db247b-47de-49e8-b197-d50329bd7ce4"
 					(reference "R138")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "VCU_H11G-altium-import:GND_POWER_GROUND")
+		(at 130.81 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d8beeab4-68c5-46f3-a556-0eae84d65149")
+		(property "Reference" "#PWR0215"
+			(at 130.81 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 130.81 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 130.81 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 130.81 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin ""
+			(uuid "c21b9f2a-07a7-4f07-8809-1e5f31709005")
+		)
+		(instances
+			(project "VCU H12"
+				(path "/e2069ca5-8c6f-44b9-8779-a09e413ab832/c7db247b-47de-49e8-b197-d50329bd7ce4"
+					(reference "#PWR0215")
 					(unit 1)
 				)
 			)
@@ -12199,6 +13231,459 @@
 			(project "VCU H12"
 				(path "/e2069ca5-8c6f-44b9-8779-a09e413ab832/c7db247b-47de-49e8-b197-d50329bd7ce4"
 					(reference "J25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Celestial Altium Library - altium_library:Resistor")
+		(at 322.58 102.87 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f49e7e56-106f-44d5-aacb-a7192c2a3d79")
+		(property "Reference" "R164"
+			(at 323.596 102.616 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Value" "${ALTIUM_VALUE}"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Footprint" "VCU_H11G-import-fps:RES 0603_1608"
+			(at 322.58 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 322.58 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 330 OHM 1% 1/10W 0603"
+			(at 322.58 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PART NUMBER" "CRGCQ0603F330R"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "ALTIUM_VALUE" "10kOhms"
+			(at 323.596 105.156 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "COMPONENTLINK1DESCRIPTION" "Datasheet"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "COMPONENTLINK1URL" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773204-3&DocType=DS&DocLang=English"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "COMPONENTLINK2DESCRIPTION" "DigiKey Link"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "COMPONENTLINK2URL" "https://www.digikey.com/en/products/detail/te-connectivity-passive-product/CRGCQ0603F330R/8576284"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "COMPOSITION" "Thick Film"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "DEVICE PACKAGE" "0603 (1608 Metric)"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "FEATURES" "Automotive AEC-Q200, Moisture Resistant"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "HEIGHT - SEATED (MAX)" "0.022\" (0.55mm)"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "LASTUPDATED" "19/09/2022 13:21:15"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "LIFECYCLE STATUS" "Active"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "MANUFACTURER" "TE Connectivity Passive Product"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "MINIMUM ORDER" "1"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "NUMBER OF TERMINATIONS" "2"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "OPERATING TEMPERATURE" "-55°C ~ 155°C"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "PACKAGE / CASE" "0603 (1608 Metric)"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "PACKAGING" "CutTape"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "PARTID" "24001"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "PART STATUS" "Active"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "POWER (WATTS)" "0.1W, 1/10W"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "PRICE" "0.01"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "RATINGS" "AEC-Q200"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "RESISTANCE" "330 Ohms"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "SERIES" "CRGCQ"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "SIZE / DIMENSION" "0.063\" L x 0.031\" W (1.60mm x 0.80mm)"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "SUPPLIER 1" "DigiKey"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "SUPPLIER PART NUMBER 1" "A129682CT-ND"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "SUPPLIER DEVICE PACKAGE" "0603"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "TEMPERATURE COEFFICIENT" "±100ppm/°C"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "TOLERANCE" "±1%"
+			(at 321.564 97.282 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(pin "2"
+			(uuid "fb55be09-01f0-49d8-bda0-272263c3d25c")
+		)
+		(pin "1"
+			(uuid "9fab990d-6f62-4067-99e2-42acc95a006a")
+		)
+		(instances
+			(project "VCU H12"
+				(path "/e2069ca5-8c6f-44b9-8779-a09e413ab832/c7db247b-47de-49e8-b197-d50329bd7ce4"
+					(reference "R164")
 					(unit 1)
 				)
 			)

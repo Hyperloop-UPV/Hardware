@@ -8,7 +8,7 @@
 		(unlocked yes)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "05b46cb9-1e69-4815-a8a8-9ad9083f01b8")
+		(uuid "5a2d19ca-95f2-4217-9e39-8163d4239517")
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -21,7 +21,7 @@
 		(unlocked yes)
 		(layer "F.SilkS")
 		(hide yes)
-		(uuid "77116acb-96ef-48fa-95df-f35862a5f410")
+		(uuid "f3b3124e-3cec-4a47-9e5a-6b5ea67450f4")
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -33,7 +33,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "db501df9-7a4f-4a60-8f38-1d038c7497ad")
+		(uuid "74155ebc-c3ab-48d9-9f3f-8b9df695dc66")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -44,7 +44,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "43c2b00f-07ca-4e21-ba81-850b00bfe764")
+		(uuid "ddb7cc34-7529-47e7-94a0-7098a29b8cc9")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -54,14 +54,25 @@
 	(sheetname "Architecture")
 	(sheetfile "Architecture.kicad_sch")
 	(duplicate_pad_numbers_are_jumpers no)
-	(pad "1" thru_hole circle
+		(pad "1" thru_hole circle
 		(at 0 0)
 		(size 6.4 6.4)
 		(drill 3.2)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
 		(thermal_bridge_angle 90)
-		(uuid "15110866-44d6-4fd3-bd33-b32849381224")
+		(uuid "ec4c217e-32c6-4ee6-bdf2-021eefa864db")
+	)
+	(fp_rect
+		(start -3.45 -3.45)
+		(end 3.45 3.45)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "001156e9-c661-45b5-b383-6be3253684f5")
 	)
 	(embedded_fonts no)
 )
