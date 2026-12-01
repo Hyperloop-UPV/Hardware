@@ -1641,6 +1641,12 @@
 		(uuid "386cdae9-ad43-4856-863e-a5b6c2c63dd0")
 	)
 	(junction
+		(at 149.86 111.76)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6a26ba71-e74f-4d34-8d21-546a1a642d13")
+	)
+	(junction
 		(at 149.86 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1730,7 +1736,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 109.22) (xy 149.86 116.84)
+			(xy 149.86 109.22) (xy 149.86 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1777,6 +1783,16 @@
 			(type default)
 		)
 		(uuid "bac4069f-aad9-4768-9234-18cb1457224d")
+	)
+	(wire
+		(pts
+			(xy 149.86 111.76) (xy 149.86 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf9d6617-8e01-4f2f-adb0-af688210312a")
 	)
 	(wire
 		(pts
@@ -25275,6 +25291,85 @@
 			(project "VCU H12"
 				(path "/e2069ca5-8c6f-44b9-8779-a09e413ab832/b6a152aa-448f-4d82-bd73-375f4bc3c63a"
 					(reference "#PWR0220")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Hyperloop UPV:Test point 1.2mm-Symbol-1")
+		(at 149.86 111.76 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cfeadc74-f5ad-4536-ab95-c8f03ba35d8e")
+		(property "Reference" "TP76"
+			(at 153.162 110.236 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "Test point 1.2mm"
+			(at 155.194 110.998 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "VCU_H11G-import-fps:Test point 1.2mm-Footprint-1"
+			(at 149.86 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1.2mm Test point"
+			(at 149.86 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cd19fb0f-c32c-4520-98e0-af8cb142a1c2")
+		)
+		(instances
+			(project "VCU H12"
+				(path "/e2069ca5-8c6f-44b9-8779-a09e413ab832/b6a152aa-448f-4d82-bd73-375f4bc3c63a"
+					(reference "TP76")
 					(unit 1)
 				)
 			)
