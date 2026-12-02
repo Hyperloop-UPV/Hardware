@@ -1,0 +1,21 @@
+Potencia disipada por los bleed resistors [R1, R2] (CRGP1206F470K) 470 kOhm, 200 V, 0.5 W:
+     I = 200V / 470kOhm = 0.0004255 A
+     W = 0.0004255A * 200V = 0.0851 w
+
+Perdidas de los diodos del lado de alto voltage [CR1, CR2] (VS-10ETF10S-M3) If 10 A, 1 kV, Vf 1.33 V:
+     Pc = 1.33V * 1.1A = 1.463 W
+     Ps = 1.05uC * 400V * 100kHz = 42 W (Muchas perdidas, hay que cambiarlos por Schottky)
+
+Perdidas de los diodos del lado de bajo voltage [CR3, CR4, CR5, CR6] (V40D103C) If 40 A, 100 V, Vf 0.35 V:
+     Pc = 0.35 * 8.731 = 3.055 W
+     Ps = (aprox 0 W por ser Schottky)
+
+
+
+
+
+Protecciones de corriente y voltage (zenner) en el secundario.
+Espacio de 4mm entre HV, LV y control.
+Condensadores ceramicos cerca de los MOSFETS.
+Condensadores en Y.
+Sensado de voltage, corriente y temperatura.
