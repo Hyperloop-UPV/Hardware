@@ -508,7 +508,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 1.0,
+        "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -663,12 +663,330 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Critical Parameter",
+          "name": "Critical Parameter",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DATASHEET_URL",
+          "name": "DATASHEET_URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DF @ 1 kHz (%)",
+          "name": "DF @ 1 kHz (%)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "H (mm)",
+          "name": "H (mm)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Height",
+          "name": "Height",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "IOut1 (A)",
+          "name": "IOut1 (A)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "IR (A)",
+          "name": "IR (A)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "IRIPPLE (A)",
+          "name": "IRIPPLE (A)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "ISAT (A)",
+          "name": "ISAT (A)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L (mm)",
+          "name": "L (mm)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "L (µH)",
+          "name": "L (µH)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "LS (µH)",
+          "name": "LS (µH)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MANUFACTURER",
+          "name": "MANUFACTURER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MPN",
+          "name": "MPN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer",
+          "name": "Manufacturer",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer URL",
+          "name": "Manufacturer URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Name",
+          "name": "Manufacturer_Name",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Manufacturer_Part_Number",
+          "name": "Manufacturer_Part_Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Match Code",
+          "name": "Match Code",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mounting Technology",
+          "name": "Mounting Technology",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Part Number",
+          "name": "Mouser Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Mouser Price/Stock",
+          "name": "Mouser Price/Stock",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Operating Temperature",
+          "name": "Operating Temperature",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Package",
+          "name": "Package",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Part Number",
+          "name": "Part Number",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Pins",
+          "name": "Pins",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Pins (Value)",
+          "name": "Pins (Value)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Published Date",
+          "name": "Published Date",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "RDC 1 (mΩ)",
+          "name": "RDC 1 (mΩ)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "RDC 2 (mΩ)",
+          "name": "RDC 2 (mΩ)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "RDC 3 (mΩ)",
+          "name": "RDC 3 (mΩ)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "RDC 4 (mΩ)",
+          "name": "RDC 4 (mΩ)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "RISO",
+          "name": "RISO",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SOURCE_URL",
+          "name": "SOURCE_URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Series",
+          "name": "Series",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Size",
+          "name": "Size",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Ti",
+          "name": "Ti",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Tl (mm)",
+          "name": "Tl (mm)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "VIN",
+          "name": "VIN",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "VOut1 (V)",
+          "name": "VOut1 (V)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "VR (V (DC))",
+          "name": "VR (V (DC))",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Vaux (V)",
+          "name": "Vaux (V)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Voltage",
+          "name": "Voltage",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "W (mm)",
+          "name": "W (mm)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "dV/dt (V/µs)",
+          "name": "dV/dt (V/µs)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "fswitch (kHz)",
+          "name": "fswitch (kHz)",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "n",
+          "name": "n",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Created Date",
+          "name": "Created Date",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Description",
+          "name": "Description",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Capacitance",
+          "name": "Capacitance",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "#",
+          "name": "${ITEM_NUMBER}",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "C",
+          "name": "C",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MNP",
+          "name": "MNP",
+          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "Default Editing",
+      "name": "",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -713,7 +1031,7 @@
         "uuid": "dee89c75-bbf4-4f2b-a80b-6b0c5e6d1f44"
       }
     ],
-    "used_designators": "Q1-2,MP1-4,CR1-6,U1-2,#PWR1-4,T1,L1,C1-5,R1-6,J1,F1",
+    "used_designators": "Q1-2,MP1-4,CR1-6,U1-9,#PWR1-4,T1,L1,C1-15,R1-25,J1-2,F1-2,D1-4,IC1-2",
     "variants": []
   },
   "sheets": [
