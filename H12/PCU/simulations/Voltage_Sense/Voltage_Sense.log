@@ -1,0 +1,56 @@
+Circuit: * Z:\home\gonzalo\hyper\h12\Hardware\H12\PCU\simulations\Voltage_Sense\Voltage_Sense.asc
+
+Model "u2:nmos1": Oxide thickness thinner than recommended for a level 3 MOSFET.
+Model "u2:pmos1": Oxide thickness thinner than recommended for a level 3 MOSFET.
+Instance "m:u2:12": Length shorter than recommended for a level 3 MOSFET.
+Instance "m:u2:9": Length shorter than recommended for a level 3 MOSFET.
+Instance "m:u2:7": Length shorter than recommended for a level 3 MOSFET.
+Instance "m:u2:6": Length shorter than recommended for a level 3 MOSFET.
+Instance "m:u2:5": Length shorter than recommended for a level 3 MOSFET.
+Instance "m:u2:11": Length shorter than recommended for a level 3 MOSFET.
+Instance "m:u2:10": Length shorter than recommended for a level 3 MOSFET.
+Instance "m:u2:8": Length shorter than recommended for a level 3 MOSFET.
+Instance "m:u2:3": Length shorter than recommended for a level 3 MOSFET.
+Instance "m:u2:2": Length shorter than recommended for a level 3 MOSFET.
+Instance "m:u2:4": Length shorter than recommended for a level 3 MOSFET.
+Direct Newton iteration failed to find .op point.  (Use ".option noopiter" to skip.)
+Starting Gmin stepping
+Gmin = 10
+Gmin = 1.07374
+Gmin = 0.115292
+Gmin = 0.0123794
+Gmin = 0.00132923
+Gmin = 0.000142725
+Gmin = 1.5325e-005
+Gmin = 1.6455e-006
+Gmin = 1.76685e-007
+Gmin = 1.89714e-008
+Gmin = 2.03704e-009
+Gmin = 2.18725e-010
+Gmin = 2.34854e-011
+Gmin = 2.52173e-012
+Gmin = 2.70769e-013
+Gmin = 0
+Gmin stepping succeeded in finding the operating point.
+
+Ignoring empty pin current: Ix(u2:vin)
+Ignoring empty pin current: Ix(u2:vin)
+.step rf=24000
+.step rf=33000
+
+Date: Sun Dec 13 19:57:36 2026
+Total elapsed time: 0.544 seconds.
+
+tnom = 27
+temp = 27
+method = modified trap
+totiter = 14229
+traniter = 14189
+tranpoints = 7068
+accept = 7062
+rejected = 6
+matrix size = 117
+fillins = 63
+solver = Normal
+Matrix Compiler1: 11.87 KB object code size  1.6/0.9/[0.8]
+Matrix Compiler2: off

@@ -1,0 +1,32 @@
+Version 4
+SymbolType BLOCK
+RECTANGLE Normal -80 -80 80 80
+WINDOW 0 0 -80 Bottom 2
+WINDOW 3 0 80 Top 2
+SYMATTR Prefix X
+SYMATTR Value acpl-c87a
+SYMATTR Description ACPL-C87B isolated voltage sensor (Broadcom macromodel acpl-c87a, BrcmACPLC87A_MOD.sub)
+PIN -80 -48 LEFT 8
+PINATTR PinName VDD1
+PINATTR SpiceOrder 1
+PIN -80 -16 LEFT 8
+PINATTR PinName VIN
+PINATTR SpiceOrder 2
+PIN -80 16 LEFT 8
+PINATTR PinName SHDN
+PINATTR SpiceOrder 3
+PIN -80 48 LEFT 8
+PINATTR PinName GND1
+PINATTR SpiceOrder 4
+PIN 80 48 RIGHT 8
+PINATTR PinName GND2
+PINATTR SpiceOrder 5
+PIN 80 16 RIGHT 8
+PINATTR PinName VOUT-
+PINATTR SpiceOrder 6
+PIN 80 -16 RIGHT 8
+PINATTR PinName VOUT+
+PINATTR SpiceOrder 7
+PIN 80 -48 RIGHT 8
+PINATTR PinName VDD2
+PINATTR SpiceOrder 8

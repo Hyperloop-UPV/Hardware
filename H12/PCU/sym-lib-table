@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "PCU") (type "KiCad") (uri "${KIPRJMOD}/libs/PCU.kicad_sym") (options "") (descr "PCU project symbols"))
+)

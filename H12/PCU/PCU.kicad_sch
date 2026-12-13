@@ -1,0 +1,884 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "e2c54b5b-e982-45c5-9125-5d6aee5815b6")
+	(paper "A4")
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 44.45 83.82) (xy 50.8 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0366dc47-e675-4b93-8e4a-4ab5ceff9bc8")
+	)
+	(wire
+		(pts
+			(xy 44.45 86.36) (xy 50.8 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "346f274c-3114-4f52-aaf6-bd39596bc2d5")
+	)
+	(wire
+		(pts
+			(xy 44.45 73.66) (xy 50.8 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5630dadd-0e2b-443b-8c14-c9f78399d04c")
+	)
+	(wire
+		(pts
+			(xy 44.45 71.12) (xy 50.8 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57d83abd-7b8f-4c1e-bd3e-e07de739752a")
+	)
+	(wire
+		(pts
+			(xy 44.45 68.58) (xy 50.8 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "581b212c-481a-44ad-81a2-08142c19b187")
+	)
+	(wire
+		(pts
+			(xy 44.45 88.9) (xy 50.8 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "76d11c90-4c7f-4f79-9722-c349b43857e6")
+	)
+	(wire
+		(pts
+			(xy 44.45 111.76) (xy 50.8 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b349528-0279-4aa7-81f2-13f4fb02fef1")
+	)
+	(wire
+		(pts
+			(xy 44.45 93.98) (xy 50.8 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5235bf1-dd61-4707-b3c2-441329bee043")
+	)
+	(wire
+		(pts
+			(xy 44.45 91.44) (xy 50.8 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba02cd74-735a-47c3-828a-0f19a927dfd7")
+	)
+	(wire
+		(pts
+			(xy 44.45 63.5) (xy 50.8 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c67c8e35-218e-4b48-8ccf-fe90da205828")
+	)
+	(wire
+		(pts
+			(xy 44.45 114.3) (xy 50.8 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7c39e53-de29-4bad-b9fc-e425bf5d71a7")
+	)
+	(wire
+		(pts
+			(xy 44.45 66.04) (xy 50.8 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cfbf56d5-5098-494f-ad1c-bccda386b2eb")
+	)
+	(wire
+		(pts
+			(xy 44.45 96.52) (xy 50.8 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0e4e1f3-ef83-4206-960f-4ac9fcdbbf28")
+	)
+	(wire
+		(pts
+			(xy 44.45 76.2) (xy 50.8 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f71b951b-5c96-4a2b-91ed-f3a640b0b50b")
+	)
+	(sheet
+		(at 31.75 26.67)
+		(size 12.7 102.87)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "13c94d72-8aac-4131-af38-64687773709c")
+		(property "Sheetname" "PPU_Connector"
+			(at 31.75 25.9584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "PPU_Connector.kicad_sch"
+			(at 31.75 130.1246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PHASE_R_MOTOR_A" passive
+			(at 44.45 63.5 0)
+			(uuid "1b997d77-b25a-4540-9de4-9a040cd05b28")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE_S_MOTOR_A" passive
+			(at 44.45 66.04 0)
+			(uuid "328238dd-7b89-4cb4-b9d3-35608474ea4a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE_T_MOTOR_A" passive
+			(at 44.45 68.58 0)
+			(uuid "461ab45c-2672-4e29-9f44-8639bb1d9779")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE_R_N_MOTOR_A" passive
+			(at 44.45 71.12 0)
+			(uuid "c57161d4-f83c-45be-b804-5e0b0f78b27a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE_S_N_MOTOR_A" passive
+			(at 44.45 73.66 0)
+			(uuid "8095d250-fb25-44d7-a27f-a6bedf306521")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE_T_N_MOTOR_A" passive
+			(at 44.45 76.2 0)
+			(uuid "b38b26a7-8aef-4cf0-95c6-d3f7cec56d31")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE_R_MOTOR_B" passive
+			(at 44.45 83.82 0)
+			(uuid "3c60af27-bd55-4c06-8ede-88c982dd4898")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE_S_MOTOR_B" passive
+			(at 44.45 86.36 0)
+			(uuid "0dbf0ce8-4b2d-470b-bb38-b97b2e97ac9c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE_T_MOTOR_B" passive
+			(at 44.45 88.9 0)
+			(uuid "ab43eb02-0385-428c-94a4-b0f7382c6f09")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE_R_N_MOTOR_B" passive
+			(at 44.45 91.44 0)
+			(uuid "04ef91ee-b6cf-4fc1-81f7-55de64d51982")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE_S_N_MOTOR_B" passive
+			(at 44.45 93.98 0)
+			(uuid "9728fa28-db22-4816-906e-aeac129d7d10")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE_T_N_MOTOR_B" passive
+			(at 44.45 96.52 0)
+			(uuid "2ec590e1-02b9-4a5f-ae52-b4311fc99a16")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "READY_MOTOR_A" passive
+			(at 44.45 30.48 0)
+			(uuid "19385b23-d938-49ce-bb1b-61e187e24e4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAULT_MOTOR_A" passive
+			(at 44.45 33.02 0)
+			(uuid "e28196a7-a6ab-45ab-96bf-478893155782")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RESET_MOTOR_A" passive
+			(at 44.45 35.56 0)
+			(uuid "976209f6-6113-44e0-9a80-8ca668dc2cea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TEMP_MOTOR_A" passive
+			(at 44.45 38.1 0)
+			(uuid "cdf2a275-dccd-401e-9a74-5064a6f242e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "READY_MOTOR_B" passive
+			(at 44.45 43.18 0)
+			(uuid "e7ec2d81-7015-4747-b45b-a22abec07f2e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAULT_MOTOR_B" passive
+			(at 44.45 45.72 0)
+			(uuid "398da705-423c-4c3c-a98c-f92b0e2fdf91")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "RESET_MOTOR_B" passive
+			(at 44.45 48.26 0)
+			(uuid "5fa4bac5-0285-4e0b-90bf-5c8359d5c5c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "TEMP_MOTOR_B" passive
+			(at 44.45 50.8 0)
+			(uuid "79853f7b-bc3d-4710-ab76-7800f3d0fb4f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VOLTAGE_MOTOR_A" passive
+			(at 44.45 111.76 0)
+			(uuid "7b576379-76ef-4915-9629-bb6016036fac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "VOLTAGE_MOTOR_B" passive
+			(at 44.45 114.3 0)
+			(uuid "64e2208a-ff98-4fb4-9cea-58c23a71ea27")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "PCU"
+				(path "/e2c54b5b-e982-45c5-9125-5d6aee5815b6"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 50.8 60.96)
+		(size 50.8 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "14ab789f-8de0-40d3-b769-669ef35f89d0")
+		(property "Sheetname" "LevelShifting"
+			(at 50.8 60.2484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "LevelShifting.kicad_sch"
+			(at 50.8 102.1846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PWM_U_MOTOR_A" input
+			(at 101.6 63.5 0)
+			(uuid "b7089b6e-aaf2-4a57-8027-02bc5b39c010")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWM_V_MOTOR_A" input
+			(at 101.6 66.04 0)
+			(uuid "87271c16-a7e5-4adf-a9eb-2d7b7962159f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWM_W_MOTOR_A" input
+			(at 101.6 68.58 0)
+			(uuid "15f87e6d-283b-4593-93c2-172af18e2c5f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWM_U_N_MOTOR_A" input
+			(at 101.6 71.12 0)
+			(uuid "de40a2ee-76d4-4799-87dd-1a7d47548b09")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWM_V_N_MOTOR_A" input
+			(at 101.6 73.66 0)
+			(uuid "828f8d05-6f2b-44bc-9e92-64f32313ed9b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWM_W_N_MOTOR_A" input
+			(at 101.6 76.2 0)
+			(uuid "a6f20c86-65be-49ff-a1ef-ecf4e9877cd2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BUFF_EN_MOTOR_A" input
+			(at 101.6 78.74 0)
+			(uuid "31142ad2-de61-4a9d-9a3e-843a2f7f00b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE_R_MOTOR_A" output
+			(at 50.8 63.5 180)
+			(uuid "0cb5c56a-1d51-4448-8222-b6732bf91d00")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PHASE_S_MOTOR_A" output
+			(at 50.8 66.04 180)
+			(uuid "71de4431-53ac-48db-b857-acdc3b381c15")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PHASE_T_MOTOR_A" output
+			(at 50.8 68.58 180)
+			(uuid "667aeba1-d3c1-47c4-96db-5d25a50d1463")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PHASE_R_N_MOTOR_A" output
+			(at 50.8 71.12 180)
+			(uuid "5690bea7-dcd2-44eb-b507-6ac2b3108084")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PHASE_S_N_MOTOR_A" output
+			(at 50.8 73.66 180)
+			(uuid "a77bdc79-116c-45af-bb8e-5e0130d9498a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PHASE_T_N_MOTOR_A" output
+			(at 50.8 76.2 180)
+			(uuid "f0d1731f-253d-449d-9cde-02fbbc5d7bdc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PWM_U_MOTOR_B" input
+			(at 101.6 83.82 0)
+			(uuid "2e644faa-d903-45d9-8ca6-be1925ae733c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWM_V_MOTOR_B" input
+			(at 101.6 86.36 0)
+			(uuid "01cc3c1c-369d-4735-a75f-dcec38c8b1ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWM_W_MOTOR_B" input
+			(at 101.6 88.9 0)
+			(uuid "2742d828-dd27-4dc2-8291-c82f6a618176")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWM_U_N_MOTOR_B" input
+			(at 101.6 91.44 0)
+			(uuid "3789003b-f8d4-45ad-a7f5-e24d8b9f4317")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWM_V_N_MOTOR_B" input
+			(at 101.6 93.98 0)
+			(uuid "17891656-0900-4f4b-9b5a-2c21dd6b1e5c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PWM_W_N_MOTOR_B" input
+			(at 101.6 96.52 0)
+			(uuid "1a40f8bd-c83f-4e49-bbcc-52c648bfa07a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BUFF_EN_MOTOR_B" input
+			(at 101.6 99.06 0)
+			(uuid "bf10d58e-b531-46b1-9792-0ef18891845c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PHASE_R_MOTOR_B" output
+			(at 50.8 83.82 180)
+			(uuid "fab862cf-ba14-41f9-a62c-5814f875ff03")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PHASE_S_MOTOR_B" output
+			(at 50.8 86.36 180)
+			(uuid "a4f18551-9de1-47b8-94e8-18ac49e75d59")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PHASE_T_MOTOR_B" output
+			(at 50.8 88.9 180)
+			(uuid "0685e612-ac64-44a8-8357-d37a469b2f50")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PHASE_R_N_MOTOR_B" output
+			(at 50.8 91.44 180)
+			(uuid "1ddd6bac-6583-45e7-a3e4-01097521aa0a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PHASE_S_N_MOTOR_B" output
+			(at 50.8 93.98 180)
+			(uuid "dd9bbe2a-84ef-4caa-9262-e8f5ad564464")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PHASE_T_N_MOTOR_B" output
+			(at 50.8 96.52 180)
+			(uuid "600413c0-6aea-41c1-80f1-4522eecebf36")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PCU"
+				(path "/e2c54b5b-e982-45c5-9125-5d6aee5815b6"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 50.8 106.68)
+		(size 50.8 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "58dfa047-83a3-4ef5-9cd3-eea8dccb0c3a")
+		(property "Sheetname" "CableDisconnectDetection"
+			(at 50.8 105.9684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CableDisconnectDetection.kicad_sch"
+			(at 50.8 119.9646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "VOLTAGE_MOTOR_A" passive
+			(at 50.8 111.76 180)
+			(uuid "23cc54db-fa95-4328-8507-a10b53cac960")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "VOLTAGE_MOTOR_B" passive
+			(at 50.8 114.3 180)
+			(uuid "dd4d9542-8ef6-4365-8f92-f7e477b36a4d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "PCU"
+				(path "/e2c54b5b-e982-45c5-9125-5d6aee5815b6"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 182.88 50.8)
+		(size 54.61 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7f7dd61a-b6d6-4cb4-a7f1-7023d0928b91")
+		(property "Sheetname" "CurrentSense"
+			(at 182.88 50.0884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "CurrentSense.kicad_sch"
+			(at 182.88 81.8646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PCU"
+				(path "/e2c54b5b-e982-45c5-9125-5d6aee5815b6"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 106.68 46.99)
+		(size 69.85 59.69)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 185 0 1)
+		)
+		(uuid "c5e111be-0336-4146-ba44-4b40b788f0de")
+		(property "Sheetname" "MCU"
+			(at 106.68 46.2784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 106.68 107.2646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "PCU"
+				(path "/e2c54b5b-e982-45c5-9125-5d6aee5815b6"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
