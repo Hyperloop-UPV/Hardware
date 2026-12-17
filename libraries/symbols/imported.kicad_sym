@@ -1,0 +1,622 @@
+(kicad_symbol_lib
+	(version 20211014)
+	(generator "kicad_symbol_editor")
+	(symbol "KSZ8041TLI" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+	    (property "Reference" "U" (id 0) (at 0 0 0)
+	      (effects (font (size 1.27 1.27)) (justify bottom))
+	    )
+	    (property "Value" "KSZ8041TLI" (id 1) (at 0 0.0 0)
+	      (effects (font (size 1.27 1.27)) (justify bottom))
+	    )
+	    (property "Footprint" "KSZ8041TLI:48PIN-TQFN" (id 2) (at 0 0 0)
+	      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+	    )
+	    (property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/KSZ8041TLI_Microchip_Technology.pdf" (id 3) (at 0 0 0)
+	      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+	    )
+	    (property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/KSZ8041TLI_Microchip_Technology.pdf" (id 4) (at 0 0 0)
+	      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+	    )
+	    (property "DESCRIPTION" "1/1 Transceiver Full MII, RMII 48-TQFP (7x7)" (id 5) (at 0 0 0)
+	      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+	    )
+	    (property "MANUFACTURER" "Microchip Technology" (id 6) (at 0 0 0)
+	      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+	    )
+	    (property "MPN" "KSZ8041TLI" (id 7) (at 0 0 0)
+	      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+	    )
+	    (property "Package" "TQFP-48 Microchip" (id 8) (at 0 0 0)
+	      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+	    )
+	    (property "SOURCE_URL" "https://www.snapeda.com/parts/KSZ8041TLI/Microchip+Technology/view-part/" (id 9) (at 0 0 0)
+	      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+	    )
+	    (symbol "KSZ8041TLI_0_0"
+	      (text "KSZ8041TLI" (at 7.63249 -15.265 900)
+	        (effects (font (size 5.08832 5.08832)) (justify bottom left))
+	      )
+	      (text "MICREL" (at 0.0 -10.1835 900)
+	        (effects (font (size 5.09177 5.09177)) (justify bottom left))
+	      )
+	      (rectangle (start -30.48 -33.02) (end 33.02 30.48)
+	        (stroke (width 0.254)) (fill (type background))
+	      )
+	      (pin power_in line (at -35.56 27.94 0) (length 5.08)
+	        (name "GND"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "1"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin power_in line (at -35.56 25.4 0) (length 5.08)
+	        (name "GND"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "2"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin power_in line (at -35.56 22.86 0) (length 5.08)
+	        (name "GND"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "3"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin power_in line (at -35.56 20.32 0) (length 5.08)
+	        (name "VDDA_1.8"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "4"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin power_in line (at -35.56 17.78 0) (length 5.08)
+	        (name "VDDA_1.8"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "5"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin power_out line (at -35.56 15.24 0) (length 5.08)
+	        (name "V1.8_OUT"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "6"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin power_in line (at -35.56 12.7 0) (length 5.08)
+	        (name "VDDA_3.3"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "7"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin power_in line (at -35.56 10.16 0) (length 5.08)
+	        (name "VDDA_3.3"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "8"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin bidirectional line (at -35.56 7.62 0) (length 5.08)
+	        (name "RX-"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "9"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin bidirectional line (at -35.56 5.08 0) (length 5.08)
+	        (name "RX+"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "10"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin bidirectional line (at -35.56 2.54 0) (length 5.08)
+	        (name "TX-"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "11"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin bidirectional line (at -35.56 0.0 0) (length 5.08)
+	        (name "TX+"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "12"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin power_in line (at -35.56 -2.54 0) (length 5.08)
+	        (name "GND"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "13"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin output line (at -35.56 -5.08 0) (length 5.08)
+	        (name "XO"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "14"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin input line (at -35.56 -7.62 0) (length 5.08)
+	        (name "XI/REFCLK/CLOCK"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "15"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin passive line (at -35.56 -10.16 0) (length 5.08)
+	        (name "REXT"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "16"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin power_in line (at -35.56 -12.7 0) (length 5.08)
+	        (name "GND"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "17"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin bidirectional line (at -35.56 -15.24 0) (length 5.08)
+	        (name "MDIO"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "18"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin input line (at -35.56 -17.78 0) (length 5.08)
+	        (name "MDC"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "19"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin input line (at -35.56 -20.32 0) (length 5.08)
+	        (name "RXD3/PHYAD0"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "20"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin input line (at -35.56 -22.86 0) (length 5.08)
+	        (name "RXD2/PHYAD1"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "21"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin output line (at -35.56 -25.4 0) (length 5.08)
+	        (name "RXD1/RXD[1]/PHYAD2"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "22"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin output line (at -35.56 -27.94 0) (length 5.08)
+	        (name "RXD0/RXD[0]/RX_DUPLEX"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "23"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin power_in line (at -35.56 -30.48 0) (length 5.08)
+	        (name "GND"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "24"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin power_in line (at 38.1 -30.48 180.0) (length 5.08)
+	        (name "VDDIO_3.3"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "25"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin power_in line (at 38.1 -27.94 180.0) (length 5.08)
+	        (name "VDDIO_3.3"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "26"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin output line (at 38.1 -25.4 180.0) (length 5.08)
+	        (name "RXDV/CRSDV/CONFIG2"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "27"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin output line (at 38.1 -22.86 180.0) (length 5.08)
+	        (name "RXC"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "28"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin output line (at 38.1 -20.32 180.0) (length 5.08)
+	        (name "RXER/RX_ER/ISO"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "29"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin power_in line (at 38.1 -17.78 180.0) (length 5.08)
+	        (name "GND"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "30"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin power_in line (at 38.1 -15.24 180.0) (length 5.08)
+	        (name "VDD_1.8"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "31"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin open_collector line (at 38.1 -12.7 180.0) (length 5.08)
+	        (name "INTRP"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "32"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin input line (at 38.1 -10.16 180.0) (length 5.08)
+	        (name "TXC"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "33"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin input line (at 38.1 -7.62 180.0) (length 5.08)
+	        (name "TXEN/TX_EN"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "34"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin input line (at 38.1 -5.08 180.0) (length 5.08)
+	        (name "TXD0/TXD[0]/TX"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "35"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin input line (at 38.1 -2.54 180.0) (length 5.08)
+	        (name "TXD1/TXD[1]/SYNC"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "36"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin power_in line (at 38.1 0.0 180.0) (length 5.08)
+	        (name "GND"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "37"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin input line (at 38.1 2.54 180.0) (length 5.08)
+	        (name "TXD2"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "38"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin input line (at 38.1 5.08 180.0) (length 5.08)
+	        (name "TXD3"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "39"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin input line (at 38.1 7.62 180.0) (length 5.08)
+	        (name "COL/CONFIG0"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "40"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin input line (at 38.1 10.16 180.0) (length 5.08)
+	        (name "CRS/CONFIG1"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "41"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin open_collector line (at 38.1 12.7 180.0) (length 5.08)
+	        (name "LED0/NWAYEN"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "42"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin open_collector line (at 38.1 15.24 180.0) (length 5.08)
+	        (name "LED1/SPEED"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "43"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin no_connect line (at 38.1 17.78 180.0) (length 5.08)
+	        (name "NC"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "44"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin no_connect line (at 38.1 20.32 180.0) (length 5.08)
+	        (name "NC"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "45"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin no_connect line (at 38.1 22.86 180.0) (length 5.08)
+	        (name "NC"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "46"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin input line (at 38.1 25.4 180.0) (length 5.08)
+	        (name "RST#"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "47"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin no_connect line (at 38.1 27.94 180.0) (length 5.08)
+	        (name "NC"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "48"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	    )
+	  )
+	(symbol "7499011222A" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+	    (property "Reference" "T" (id 0) (at 0.0 15.24 0)
+	      (effects (font (size 1.27 1.27)) (justify bottom))
+	    )
+	    (property "Value" "7499011222A" (id 1) (at 0.0 -20.32 0)
+	      (effects (font (size 1.27 1.27)) (justify bottom))
+	    )
+	    (property "Footprint" "7499011222A:7499011222A" (id 2) (at 0 0 0)
+	      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+	    )
+	    (property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/7499011222A_Wurth_Elektronik.pdf" (id 3) (at 0 0 0)
+	      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+	    )
+	    (property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/7499011222A_Wurth_Elektronik.pdf" (id 4) (at 0 0 0)
+	      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+	    )
+	    (property "DESCRIPTION" "1 Port RJ45 Magjack Connector Through Hole 10/100 Base-T, AutoMDIX" (id 5) (at 0 0 0)
+	      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+	    )
+	    (property "MANUFACTURER" "Würth Elektronik" (id 6) (at 0 0 0)
+	      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+	    )
+	    (property "MPN" "7499011222A" (id 7) (at 0 0 0)
+	      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+	    )
+	    (property "SOURCE_URL" "https://www.snapeda.com/parts/7499011222A/W%25C3%25BCrth+Elektronik+Midcom/view-part/" (id 8) (at 0 0 0)
+	      (effects (font (size 1.27 1.27)) (justify bottom) hide)
+	    )
+	    (symbol "7499011222A_0_0"
+	      (text "LED2_G+" (at 2.54 0.0 0)
+	        (effects (font (size 0.8636 0.8636)) (justify left))
+	      )
+	      (text "LED2_G-" (at 2.54 -2.54 0)
+	        (effects (font (size 0.8636 0.8636)) (justify left))
+	      )
+	      (text "LED1_G-" (at 2.54 2.54 0)
+	        (effects (font (size 0.8636 0.8636)) (justify left))
+	      )
+	      (text "LED1_G+" (at 2.54 5.08 0)
+	        (effects (font (size 0.8636 0.8636)) (justify left))
+	      )
+	      (polyline
+	        (pts (xy -7.62 12.7) (xy 6.35 12.7)) (stroke (width 0.254))
+	      )
+	      (polyline
+	        (pts (xy 10.16 7.62) (xy 10.16 -5.08)) (stroke (width 0.254))
+	      )
+	      (polyline
+	        (pts (xy 6.35 -10.16) (xy -7.62 -10.16)) (stroke (width 0.254))
+	      )
+	      (polyline
+	        (pts (xy 6.35 12.7) (xy 6.35 10.16)) (stroke (width 0.254))
+	      )
+	      (polyline
+	        (pts (xy 6.35 10.16) (xy 8.89 10.16)) (stroke (width 0.254))
+	      )
+	      (polyline
+	        (pts (xy 8.89 10.16) (xy 8.89 7.62)) (stroke (width 0.254))
+	      )
+	      (polyline
+	        (pts (xy 6.35 -10.16) (xy 6.35 -7.62)) (stroke (width 0.254))
+	      )
+	      (polyline
+	        (pts (xy 6.35 -7.62) (xy 8.89 -7.62)) (stroke (width 0.254))
+	      )
+	      (polyline
+	        (pts (xy 8.89 -7.62) (xy 8.89 -5.08)) (stroke (width 0.254))
+	      )
+	      (polyline
+	        (pts (xy 8.89 -5.08) (xy 10.16 -5.08)) (stroke (width 0.254))
+	      )
+	      (polyline
+	        (pts (xy 8.89 7.62) (xy 10.16 7.62)) (stroke (width 0.254))
+	      )
+	      (rectangle (start -7.75415492958 -13.9521126761) (end 11.2958450704 15.2578873239)
+	        (stroke (width 0.254)) (fill (type background))
+	      )
+	      (pin passive line (at -12.7 2.54 0) (length 5.08)
+	        (name "RD+"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "3"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin passive line (at -12.7 7.62 0) (length 5.08)
+	        (name "CTD"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "4"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin passive line (at -12.7 -2.54 0) (length 5.08)
+	        (name "RD-"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "6"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin passive line (at -12.7 10.16 0) (length 5.08)
+	        (name "TD+"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "1"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin passive line (at -12.7 5.08 0) (length 5.08)
+	        (name "TD-"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "2"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin passive line (at -12.7 0.0 0) (length 5.08)
+	        (name "CRD"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "5"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin passive line (at 15.24 -2.54 180.0) (length 5.08)
+	        (name "~"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "12"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin passive line (at 15.24 0.0 180.0) (length 5.08)
+	        (name "~"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "11"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin passive line (at 15.24 5.08 180.0) (length 5.08)
+	        (name "~"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "9"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin passive line (at 15.24 2.54 180.0) (length 5.08)
+	        (name "~"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "10"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin passive line (at -12.7 -12.7 0) (length 5.08)
+	        (name "SHIELD1"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "S1"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin passive line (at -12.7 -15.24 0) (length 5.08)
+	        (name "SHIELD2"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "S2"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin passive line (at -12.7 -7.62 0) (length 5.08)
+	        (name "8"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "8"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	      (pin passive line (at -12.7 -5.08 0) (length 5.08)
+	        (name "NC"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	        (number "7"
+	          (effects (font (size 1.016 1.016)))
+	        )
+	      )
+	    )
+	  )
+)

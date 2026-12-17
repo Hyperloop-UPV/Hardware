@@ -1,0 +1,441 @@
+{
+  "schema": "hl-lib/1.0",
+  "meta": {
+    "board": "LCU_H12",
+    "phase": "2 - schematic, step 1: library and symbol synthesis",
+    "date": "2026-11-10",
+    "kicad": "10.0.6",
+    "system_symbols": "/usr/share/kicad/symbols",
+    "system_footprints": "/usr/share/kicad/footprints",
+    "project_symbols": "libraries/symbols/hyperloop.kicad_sym",
+    "project_footprints": "libraries/footprints/hyperloop.pretty",
+    "scope": "Every part in bom/lcu_h12.bom.json must resolve to a symbol and a footprint. Nothing is created by guesswork: a part whose manufacturer drawing is unavailable is marked needs_drawing and stays unassigned."
+  },
+  "conventions": {
+    "symbol_source": {
+      "official": "exists in the KiCad 10 system libraries",
+      "project": "lives in the shared HL UPV library under libraries/",
+      "generic": "an official generic symbol is adequate (connectors with no signal meaning)"
+    },
+    "footprint_source": {
+      "official": "exists in the KiCad 10 system libraries",
+      "project": "must be created in libraries/footprints/hyperloop.pretty",
+      "generic": "an official generic footprint is mechanically correct (pin headers, passives)"
+    },
+    "status": {
+      "verified": "resolved and the pin/pad counts agree",
+      "unverified": "resolved but the counts disagree or the file is unreadable",
+      "to_create": "identified as needed, not written yet",
+      "needs_drawing": "cannot be created without the manufacturer drawing, which is not downloadable from here",
+      "not_used": "present in the BOM library for reference, not fitted on H12"
+    }
+  },
+  "parts": {
+    "STM32H723ZGT6": {
+      "symbol": {
+        "source": "official",
+        "lib": "MCU_ST_STM32H7",
+        "name": "STM32H723ZGTx"
+      },
+      "footprint": {
+        "source": "official",
+        "lib": "Package_QFP",
+        "name": "LQFP-144_20x20mm_P0.5mm"
+      },
+      "status": "verified",
+      "note": "LQFP-144 without exposed pad. The -1EP variants are for the BGA/other packages and must not be used here."
+    },
+    "KSZ8041TLI": {
+      "symbol": {
+        "source": "project",
+        "lib": "hyperloop-symbols",
+        "name": "KSZ8041TLI"
+      },
+      "footprint": {
+        "source": "official",
+        "lib": "Package_QFP",
+        "name": "LQFP-48_7x7mm_P0.5mm"
+      },
+      "status": "to_create",
+      "note": "Not in the KiCad libraries. 48 pins, so the pinout has to come from the datasheet or, failing that, from the VCU_H11 schematic where the same part is already placed.",
+      "blockers": [
+        "KSZ8041 datasheet (Microchip returns 403 to scripted downloads)"
+      ]
+    },
+    "7499011222A": {
+      "symbol": {
+        "source": "project",
+        "lib": "hyperloop-symbols",
+        "name": "WURTH_7499011222A"
+      },
+      "footprint": {
+        "source": "official",
+        "lib": "Connector_RJ",
+        "name": "RJ45_Wuerth_7499010121A_Horizontal"
+      },
+      "status": "to_create",
+      "note": "The generic Connector:RJ45 symbol has 8 pins; the Würth footprint has 13 pads (8 signal and centre taps, 4 LED, shield). So the part needs a real 13-pin symbol, not the generic one. The footprint comes from the Würth 7499010121A in the same WE-RJ45LAN family with the same body and pad set, but the pin-to-pad assignment of 1222A vs 0121A still has to be compared before it is trusted.",
+      "blockers": [
+        "7499011222A pin assignment vs 7499010121A drawing"
+      ]
+    },
+    "ASE-50.000MHZ-LR-T": {
+      "symbol": {
+        "source": "official",
+        "lib": "Oscillator",
+        "name": "ASE-xxxMHz"
+      },
+      "footprint": {
+        "source": "official",
+        "lib": "Oscillator",
+        "name": "Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm"
+      },
+      "status": "verified"
+    },
+    "TJA1051T/3": {
+      "symbol": {
+        "source": "official",
+        "lib": "Interface_CAN_LIN",
+        "name": "TJA1051T-3"
+      },
+      "footprint": {
+        "source": "official",
+        "lib": "Package_SO",
+        "name": "SO-8_3.9x4.9mm_P1.27mm"
+      },
+      "status": "verified",
+      "note": "The -3 suffix matters: it is the 3.3 V logic variant. TJA1051T without it has 5 V logic."
+    },
+    "SN74AHCT541": {
+      "symbol": {
+        "source": "official",
+        "lib": "74xx",
+        "name": "74AHCT541"
+      },
+      "footprint": {
+        "source": "official",
+        "lib": "Package_SO",
+        "name": "TSSOP-20_4.4x6.5mm_P0.65mm"
+      },
+      "status": "verified",
+      "note": "Used five times. The KiCad symbol shows OE1 and OE2 separately, which matches the two output-enable groups on the real part."
+    },
+    "SN74AHCT367": {
+      "symbol": {
+        "source": "official",
+        "lib": "74xx",
+        "name": "74AHCT367"
+      },
+      "footprint": {
+        "source": "official",
+        "lib": "Package_SO",
+        "name": "TSSOP-16_4.4x5mm_P0.65mm"
+      },
+      "status": "not_used",
+      "note": "NRND and replaced by SN74AHCT541. Kept only so the comparison is traceable."
+    },
+    "SN74LVC541APWR": {
+      "symbol": {
+        "source": "official",
+        "lib": "74xx",
+        "name": "74LVC541A"
+      },
+      "footprint": {
+        "source": "official",
+        "lib": "Package_SO",
+        "name": "TSSOP-20_4.4x6.5mm_P0.65mm"
+      },
+      "status": "not_used",
+      "note": "Rejected for the PWM path because it is a 3.3 V part."
+    },
+    "MCP6022-E/SN": {
+      "symbol": {
+        "source": "official",
+        "lib": "Amplifier_Operational",
+        "name": "MCP6022"
+      },
+      "footprint": {
+        "source": "official",
+        "lib": "Package_SO",
+        "name": "SOIC-8_3.9x4.9mm_P1.27mm"
+      },
+      "status": "verified",
+      "note": "Dual, so one package serves two airgap channels unless the schematic needs the halves split across sheets."
+    },
+    "LT1963AEST-3.3": {
+      "symbol": {
+        "source": "official",
+        "lib": "Regulator_Linear",
+        "name": "LT1963AxST-3.3"
+      },
+      "footprint": {
+        "source": "official",
+        "lib": "Package_TO_SOT_SMD",
+        "name": "SOT-223-3_TabPin2"
+      },
+      "status": "verified"
+    },
+    "LM5013-Q1": {
+      "symbol": {
+        "source": "project",
+        "lib": "hyperloop-symbols",
+        "name": "LM5013Q1"
+      },
+      "footprint": {
+        "source": "official",
+        "lib": "Package_SO",
+        "name": "Texas_HTSSOP-14-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask3.155x3.255mm"
+      },
+      "status": "to_create",
+      "note": "Not in the KiCad libraries. The HTSSOP-14 footprint family is present and the package is 4.4x5 mm at 0.65 mm pitch; confirm the exact variant against the datasheet.",
+      "blockers": [
+        "LM5013 datasheet (TI, not fetched)"
+      ]
+    },
+    "TE-5499922-6": {
+      "symbol": {
+        "source": "project",
+        "lib": "hyperloop-symbols",
+        "name": "LPU_Connector_26"
+      },
+      "footprint": {
+        "source": "generic",
+        "lib": "Connector_PinHeader_2.54mm",
+        "name": "PinHeader_2x13_P2.54mm_Vertical"
+      },
+      "status": "to_create",
+      "note": "The footprint is a plain 2x13 2.54 mm header, which is mechanically what an AMP-LATCH universal header is; the latches are overhang and add no pads. The SYMBOL is the interesting part: it must carry the 13 named signals so the schematic reads as an interface rather than a 26-pin mystery. That needs the LPU_H11 pinout transcribed.",
+      "blockers": [
+        "LPU_H11 26-pin pinout transcription"
+      ]
+    },
+    "MOLEX-206832-0401": {
+      "symbol": {
+        "source": "generic",
+        "lib": "Connector_Generic",
+        "name": "Conn_02x02_Odd_Even"
+      },
+      "footprint": {
+        "source": "project",
+        "lib": "hyperloop-footprints",
+        "name": "Molex_206832-0401_MicroFitPlus_2x02_P3.00mm_Vertical"
+      },
+      "status": "needs_drawing",
+      "note": "Micro-Fit+ is NOT footprint compatible with Micro-Fit 3.0 (43045), which is what the KiCad libraries carry, so the 43045 footprint must not be substituted. Used twelve times across four different pinouts (airgap, bootloader, brake chain, corner NTC), so one footprint serves all twelve.",
+      "blockers": [
+        "206832-0401 drawing (Molex returns HTTP/2 reset)"
+      ]
+    },
+    "ICM-42688-P": {
+      "symbol": {
+        "source": "project",
+        "lib": "hyperloop-symbols",
+        "name": "ICM-42688-P"
+      },
+      "footprint": {
+        "source": "official",
+        "lib": "Package_LGA",
+        "name": "Bosch_LGA-14_3x2.5mm_P0.5mm"
+      },
+      "status": "to_create",
+      "note": "The Bosch LGA-14 3x2.5 mm footprint is a dimensional match for the TDK package and is a reasonable stand-in, but it must be checked. Unpopulated by default, so it is the least urgent item here.",
+      "blockers": [
+        "ICM-42688-P datasheet (pin numbering)"
+      ]
+    },
+    "160R-0603-0.1pct": {
+      "symbol": {
+        "source": "official",
+        "lib": "Device",
+        "name": "R"
+      },
+      "footprint": {
+        "source": "official",
+        "lib": "Resistor_SMD",
+        "name": "R_0603_1608Metric"
+      },
+      "status": "verified"
+    },
+    "82306050029": {
+      "symbol": {
+        "source": "official",
+        "lib": "Device",
+        "name": "D_TVS"
+      },
+      "footprint": {
+        "source": "official",
+        "lib": "Capacitor_SMD",
+        "name": "C_0603_1608Metric"
+      },
+      "status": "verified",
+      "note": "Two-pad 0603 suppressor, so the 0603 capacitor land pattern is the correct land. Using the capacitor footprint rather than inventing an ESD one keeps the library smaller."
+    },
+    "VLMTG1300-GS08": {
+      "symbol": {
+        "source": "official",
+        "lib": "Device",
+        "name": "LED"
+      },
+      "footprint": {
+        "source": "official",
+        "lib": "LED_SMD",
+        "name": "LED_0603_1608Metric"
+      },
+      "status": "verified"
+    },
+    "VLMS1300-GS08": {
+      "symbol": {
+        "source": "official",
+        "lib": "Device",
+        "name": "LED"
+      },
+      "footprint": {
+        "source": "official",
+        "lib": "LED_SMD",
+        "name": "LED_0603_1608Metric"
+      },
+      "status": "verified"
+    },
+    "TE-1939115-1": {
+      "symbol": {
+        "source": "project",
+        "lib": "hyperloop-symbols",
+        "name": "microSD_Card"
+      },
+      "footprint": {
+        "source": "project",
+        "lib": "hyperloop-footprints",
+        "name": "TE_1939115-1_microSD"
+      },
+      "status": "needs_drawing",
+      "note": "The VCU_H11 card socket. TE publishes the drawing but the site rejects scripted downloads, so the footprint cannot be built here. The 3D model is also worth grabbing from the TE CAD download if someone is in a browser anyway.",
+      "blockers": [
+        "1939115-1 drawing (TE returns 403)"
+      ]
+    },
+    "TPS62130": {
+      "symbol": {
+        "source": "official",
+        "lib": "Regulator_Switching",
+        "name": "TPS62130"
+      },
+      "footprint": {
+        "source": "official",
+        "lib": "Package_DFN_QFN",
+        "name": "Texas_S-PVQFN-N16_EP3.45x3.45mm"
+      },
+      "status": "not_used",
+      "note": "Placeholder that carries no function on H12 unless a new rail turns out to be needed. Kept so the manifest covers every BOM key."
+    },
+    "PESD1CAN,215": {
+      "symbol": {
+        "source": "official",
+        "lib": "Device",
+        "name": "D_TVS_Dual_AAC"
+      },
+      "footprint": {
+        "source": "official",
+        "lib": "Package_TO_SOT_SMD",
+        "name": "SOT-23"
+      },
+      "status": "verified",
+      "note": "No dedicated PESD1CAN symbol in KiCad, so it uses Device:D_TVS_Dual_AAC, whose pin structure matches exactly: 1 = A1, 2 = A2, 3 = common. Verified 3 pins / 3 pads. PESD1CAN is bidirectional, so the A/C pin names in the symbol are cosmetic; wires go 1 and 2 to the two CAN lines and 3 to ground. If a dedicated symbol is ever wanted, copy this one in the Symbol Editor and rename the pins IO1 / IO2 / GND."
+    },
+    "DLW43SH510XK2L": {
+      "symbol": {
+        "source": "official",
+        "lib": "Filter",
+        "name": "Choke_CommonMode_FerriteCore_1243"
+      },
+      "footprint": {
+        "source": "project",
+        "lib": "hyperloop-footprints",
+        "name": "Murata_DLW43SH_1812_4pad"
+      },
+      "status": "verified",
+      "note": "CAN common-mode choke. The footprint started as the SnapEDA model distributed through Murata's product page (the download's how-to-import.htm redirects to snapeda.com), so it is third-party CAD of the Murata part, not Murata's own recommended land.\n\nIMPORTANT correction: as shipped, the SnapEDA pads were numbered counter-clockwise on screen (pad 1 at bottom-left) because KiCad footprint files use +Y down. The proven Altium footprint, FP-DLW43-0_2-t2_6-e0_7-MFG, numbers clockwise from the top-left. The two were vertical mirrors of each other. The pads were renumbered in place by negating Y, so the geometry now reads 1 = top-left, 2 = top-right, 3 = bottom-right, 4 = bottom-left, matching the Altium convention that flew on the VCU. Pad size and spacing are unchanged: 1.45 x 0.90 mm at x = +-2.225, y = +-1.25 mm, which also reproduces the 0.70 mm electrode encoded in the Altium footprint name.\n\nWinding pairing is 1-2 and 4-3, confirmed by Murata's supplied symbol, so can.kicad_sch's wiring is correct.\n\nThe generic Filter:Choke_CommonMode_FerriteCore_1243 symbol stays in the schematic: same pin structure, already placed and verified."
+    }
+  },
+  "project_libraries": {
+    "symbols": {
+      "path": "libraries/symbols/hyperloop.kicad_sym",
+      "note": "One shared file for every HL UPV symbol, as declared in the project sym-lib-table.",
+      "symbols": [
+        "KSZ8041TLI",
+        "LM5013Q1",
+        "LPU_Connector_26",
+        "microSD_Card",
+        "ICM-42688-P",
+        "WURTH_7499011222A"
+      ]
+    },
+    "footprints": {
+      "path": "libraries/footprints/hyperloop.pretty",
+      "note": "One shared .pretty for every HL UPV footprint, as declared in the project fp-lib-table.",
+      "footprints": [
+        "Molex_206832-0401_MicroFitPlus_2x02_P3.00mm_Vertical",
+        "TE_1939115-1_microSD",
+        "Murata_DLW43SH_1812_4pad"
+      ]
+    }
+  },
+  "blockers": [
+    {
+      "id": "B-01",
+      "item": "KSZ8041 datasheet",
+      "affects": [
+        "KSZ8041TLI"
+      ],
+      "note": "Needed for the 48-pin symbol. Microchip blocks scripted downloads; a browser download into H12/LCU/datasheets/ solves it. Alternative: read the pin numbers out of the VCU_H11 schematic, where the part is already placed."
+    },
+    {
+      "id": "B-02",
+      "item": "Molex 206832-0401 drawing",
+      "affects": [
+        "MOLEX-206832-0401"
+      ],
+      "note": "Molex blocks scripted downloads. The footprint cannot be invented: pad positions, the latch cutouts and the paste apertures come from the drawing."
+    },
+    {
+      "id": "B-03",
+      "item": "TE 1939115-1 drawing",
+      "affects": [
+        "TE-1939115-1"
+      ],
+      "note": "MicroSD socket drawing, 403 to scripted downloads. Socket footprints are not interchangeable, so there is no substitution. A browser download solves it."
+    },
+    {
+      "id": "B-04",
+      "item": "Würth 7499011222A drawing",
+      "affects": [
+        "7499011222A"
+      ],
+      "note": "Only needed to confirm that the 7499010121A footprint is mechanically identical."
+    },
+    {
+      "id": "B-05",
+      "item": "LPU_H11 26-pin pinout",
+      "affects": [
+        "TE-5499922-6"
+      ],
+      "note": "The symbol wants 13 named pins. The mapping is frozen to LPU_H11 and was never fully transcribed; it is the same task Phase 0 listed as an input."
+    },
+    {
+      "id": "B-06",
+      "item": "LM5013 and ICM-42688-P datasheets",
+      "affects": [
+        "LM5013-Q1",
+        "ICM-42688-P"
+      ],
+      "note": "Both need pin numbering. The IMU is unpopulated, so it can wait."
+    },
+    {
+      "id": "B-07",
+      "item": "DLW43SH510XK2L stray inductance",
+      "affects": [
+        "DLW43SH510XK2L"
+      ],
+      "note": "Footprint RESOLVED: Murata supplies a native KiCad footprint and STEP, now installed. What remains unverifiable is the stray (non-coupled) inductance, which NXP AH1021 wants below 500 nH and Murata does not publish in either the product datasheet or the reference specification. Accepted on the grounds that it is a wire-wound bifilar part."
+    }
+  ]
+}

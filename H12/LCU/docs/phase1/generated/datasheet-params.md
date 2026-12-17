@@ -4,17 +4,49 @@
 
 Only datasheets present in `H12/LCU/datasheets/` can be parsed. A missing PDF means the parameters below are unverified, which the risk register counts as a flag.
 
+## `82306050029`
+
+| Parameter | Extracted line |
+|---|---|
+| Working voltage | `Max. Working Voltage` |
+| Clamping | `Working Max. Clamping Trigger Leakage ESD Pulse ESD Voltage` |
+| Capacitance | `Part Number Capacitance` |
+
+Not found in the document: channels
+
+## `DLW43SH510XK2L`
+
+| Parameter | Extracted line |
+|---|---|
+| Common Mode Inductance | `2. Common mode inductance items of 11,22,51,100microH,` |
+| Rated Current | `Rated Current 230mA` |
+| DC Resistance | `DC Resistance(max.) 1Ω` |
+
+Not found in the document: dimensions
+
 ## `KSZ8041TLI`
 
-> No datasheet on disk. Parameters unverified.
-
-Wanted: Supply Voltage, RMII, PHY address, Package
+| Parameter | Extracted line |
+|---|---|
+| Supply Voltage | `Supply Voltage (VDD_1.8, VDDA_1.8, V1.8_OUT)........................................................................................... –0.5V to +2.4V` |
+| RMII | `• RMII Interface Support with External 50 MHz Sys-` |
+| PHY address | `The PHY Address is latched at power-up/reset and is configurable to any` |
+| Package | `Pin TQFP (KSZ8041TL/FTL) Packages` |
 
 ## `MCP6022-E/SN`
 
 > No datasheet on disk. Parameters unverified.
 
 Wanted: Input Offset, Gain Bandwidth, Supply Voltage, Rail-to-Rail
+
+## `MOLEX-206832-0401`
+
+| Parameter | Extracted line |
+|---|---|
+| Pitch | `Description: Micro-Fit+ Vertical Header, 3.00mm Pitch, Dual Row, 10 Circuits, Tin (Sn) Plating, UL` |
+| Circuits | `Description: Micro-Fit+ Vertical Header, 3.00mm Pitch, Dual Row, 10 Circuits, Tin (Sn) Plating, UL` |
+
+Not found in the document: PCB layout
 
 ## `OD2000-1301T15`
 
@@ -25,6 +57,12 @@ Wanted: Input Offset, Gain Bandwidth, Supply Voltage, Rail-to-Rail
 | Resolution | `Resolution 16 bit` |
 | IO-Link | `IO-Link ✔ , IO-Link V1.1` |
 | Linearity | `J Linearity ± 140 µm 2) 4) 5)` |
+
+## `PESD1CAN,215`
+
+> No datasheet on disk. Parameters unverified.
+
+Wanted: VRWM, VBR, Cd, clamping voltage, pinning
 
 ## `SN74AHCT367`
 
@@ -43,6 +81,12 @@ Wanted: Supply Voltage, Output Drive, Propagation Delay
 > No datasheet on disk. Parameters unverified.
 
 Wanted: Core, Flash, RAM, ADC, Ethernet, I/O
+
+## `TE-1939115-1`
+
+> No datasheet on disk. Parameters unverified.
+
+Wanted: PCB layout, Contacts, Card type
 
 ## `TJA1051T/3`
 

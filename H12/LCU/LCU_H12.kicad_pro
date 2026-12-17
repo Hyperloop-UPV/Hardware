@@ -140,7 +140,7 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
+        "min_clearance": 0.1,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
@@ -151,10 +151,10 @@
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
-        "min_text_thickness": 0.08,
+        "min_text_thickness": 0.1,
         "min_through_hole_diameter": 0.3,
         "min_track_width": 0.2,
-        "min_via_annular_width": 0.1,
+        "min_via_annular_width": 0.175,
         "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
@@ -469,6 +469,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -488,7 +489,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "$LCU_H12.kicad_pro",
+    "filename": "LCU_H12.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -508,7 +509,80 @@
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
         "tuning_profile": "",
-        "via_diameter": 0.6,
+        "via_diameter": 0.65,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "clearance": 0.2,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "CAN_120R",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.2,
+        "tuning_profile": "",
+        "via_diameter": 0.65,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.12,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.22,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Ethernet_100R",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.22,
+        "tuning_profile": "",
+        "via_diameter": 0.65,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Oscillator_50R",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.39,
+        "tuning_profile": "",
+        "via_diameter": 0.65,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "RMII_50R",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.39,
+        "tuning_profile": "",
+        "via_diameter": 0.65,
         "via_drill": 0.3,
         "wire_width": 6
       }
@@ -517,7 +591,65 @@
       "version": 5
     },
     "net_colors": null,
-    "netclass_assignments": null,
+    "netclass_assignments": {
+      "/CAN M/CANT_N": [
+        "CAN_120R"
+      ],
+      "/CAN M/CANT_P": [
+        "CAN_120R"
+      ],
+      "/CAN M/CAN_N": [
+        "CAN_120R"
+      ],
+      "/CAN M/CAN_P": [
+        "CAN_120R"
+      ],
+      "/CAN S/CANT_N": [
+        "CAN_120R"
+      ],
+      "/CAN S/CANT_P": [
+        "CAN_120R"
+      ],
+      "/Ethernet Interface/CRS": [
+        "RMII_50R"
+      ],
+      "/Ethernet Interface/MCU_CLK_50M": [
+        "Oscillator_50R"
+      ],
+      "/Ethernet Interface/PHY_CLK_50M": [
+        "Oscillator_50R"
+      ],
+      "/Ethernet Interface/RXD0": [
+        "RMII_50R"
+      ],
+      "/Ethernet Interface/RXD1": [
+        "RMII_50R"
+      ],
+      "/Ethernet Interface/RXER": [
+        "RMII_50R"
+      ],
+      "/Ethernet Interface/RX_N": [
+        "Ethernet_100R"
+      ],
+      "/Ethernet Interface/RX_P": [
+        "Ethernet_100R"
+      ],
+      "/Ethernet Interface/TXD0": [
+        "RMII_50R"
+      ],
+      "/Ethernet Interface/TXD1": [
+        "RMII_50R"
+      ],
+      "/Ethernet Interface/TXEN": [
+        "RMII_50R"
+      ],
+      "/Ethernet Interface/TX_N": [
+        "Ethernet_100R"
+      ],
+      "/Ethernet Interface/TX_P": [
+        "Ethernet_100R"
+      ]
+    },
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -620,7 +752,20 @@
       "sort_asc": true,
       "sort_field": "Reference"
     },
-    "bus_aliases": {},
+    "bus_aliases": {
+      "RMII": [
+        "TXD0",
+        "TXD1",
+        "TXEN",
+        "RXD0",
+        "RXD1",
+        "CRS",
+        "RXER",
+        "MCU_CLK_50M",
+        "MDC",
+        "MDIO"
+      ]
+    },
     "connection_grid_size": 50.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
@@ -656,18 +801,62 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "$LCU_H12.kicad_sch",
-        "name": "Root",
+        "filename": "LCU_H12.kicad_sch",
+        "name": "Architecture",
         "uuid": "0cba5300-a95f-4d8f-a447-e8105831fa88"
       }
     ],
-    "used_designators": "",
+    "used_designators": "U1-3,TP1-20,R1-33,J1-7,FL1-2,D1-2,C1-26,C30,C40,#SYM1-4,#PWR1-45,FB1-6,Y1,#FLG1-12,RV1-4",
     "variants": []
   },
   "sheets": [
     [
       "0cba5300-a95f-4d8f-a447-e8105831fa88",
-      "Root"
+      "Architecture"
+    ],
+    [
+      "1a974c04-a943-4f95-b396-d52a313d727f",
+      "Slave"
+    ],
+    [
+      "e875e73e-73a6-4d23-8fbd-58b227a2a467",
+      "Master"
+    ],
+    [
+      "47ed8642-f168-4ee5-bf79-0544b15223d1",
+      "CAN S"
+    ],
+    [
+      "f799ac18-963a-44f1-b286-eb3034011c7d",
+      "Airgap Bank"
+    ],
+    [
+      "4d0409d4-af8d-4708-ad44-5ca556e3c8cc",
+      "Ethernet Interface"
+    ],
+    [
+      "2e4c8bf1-38ee-4000-a64b-501d09484697",
+      "Info Leds"
+    ],
+    [
+      "754201cb-e2df-41bc-9b0d-086c90582c94",
+      "LPU Bank"
+    ],
+    [
+      "43751d32-f749-4dff-999f-8339bd6fda35",
+      "Aux Temperature"
+    ],
+    [
+      "83c6e828-d47f-4815-b6e4-d33d5a8d3362",
+      "Brake Safety Override"
+    ],
+    [
+      "dcd733ef-752f-4be2-8c3d-461a1e8ead78",
+      "SD Card"
+    ],
+    [
+      "79b60b81-88dc-48e2-b1bc-15218ed734e1",
+      "CAN M"
     ]
   ],
   "text_variables": {},

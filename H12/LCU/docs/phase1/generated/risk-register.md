@@ -11,13 +11,14 @@ A low-risk, safety-impact line is a real category here: the connector is easy to
 
 | Risk | Impact | Score | Line | Part | Drivers | Mitigation |
 |---|---|---|---|---|---|---|
-| high | safety | 7 | `L-ETH-PHY` | `KSZ8041TLI` | lifecycle_migrating (4), single_source (2), datasheet_missing (1) | AN4212 names KSZ8041NL/RNL/MLL, not the TL variant, so this is a family-level signal rather than an EOL notice for the exact part. Carried over from LCU_H11 unchanged; if a respin is ever needed, budg |
 | high | safety | 7 | `L-LPU-CONN` | `TE-5499922-6` | lifecycle_unknown (3), single_source (2), unverified (2) | Ten per board and frozen by the LPU_H11 interface, so there is no design freedom here -- only a supply question. Verify the lifecycle directly with TE and confirm the 44.5 mm body, which the Phase 0 m |
+| high | safety | 6 | `L-ETH-PHY` | `KSZ8041TLI` | lifecycle_migrating (4), single_source (2) | AN4212 names KSZ8041NL/RNL/MLL, not the TL variant, so this is a family-level signal rather than an EOL notice for the exact part. Carried over from LCU_H11 unchanged; if a respin is ever needed, budg |
 | high | safety | 6 | `L-MCU` | `STM32H723ZGT6` | single_source (2), long_lead (3), datasheet_missing (1) | Two per board. Supply, not lifecycle, is the risk: H7 parts have had multi-month lead times. Ordering both MCUs early is the single most effective de-risking action on this board. |
 | medium | safety | 3 | `L-AGP-AFE` | `MCP6022-E/SN` | unverified (2), datasheet_missing (1) | Reinstated from LCU_H10 (F-01): LCU_H11 has no analog airgap front end. One MCP6022 per channel. Amplifier supply moves from +5 V to +3.3 V, which is a net change, not a part change. |
 | medium | safety | 3 | `L-RST-DRV` | `-` | not_selected (1) | One gate: brake_fault AND the MCU enable, into the five package enable pins. RESET is active-low and buffered, so the override cannot act on the reset net; it releases the bank and the pull-downs asse |
 | medium | functional | 3 | `L-NTC-EXC` | `NTC-CONDITIONING-SET` | not_selected (1) | Values depend on the NTC part, which is the same device as LPU_H11 (Q-15). The 220 ohm / 10 nF values are inherited and only need re-checking against the chosen pull-up. |
 | medium | auxiliary | 3 | `L-IMU` | `ICM-42688-P` | new_to_design (1), single_source (2) | Unpopulated by default. |
+| medium | auxiliary | 3 | `L-SD-SOCKET` | `TE-1939115-1` | single_source (2), datasheet_missing (1) | Corrected: the VCU_H11 card socket is TE 1939115-1, not Molex 216571-2002. The Molex part is a 2-position Micro-Fit+ header that shares the SD sheet. The footprint still has to be built from the TE dr |
 | low | safety | 2 | `L-ETH-JACK` | `7499011222A` | single_source (2) | Mechanical part: a substitute will almost certainly not fit the same footprint. Treat as a stock item to buy early. |
 | low | safety | 0 | `L-AGP-CONN` | `MOLEX-206832-0401` | none | Nano-Fit to Micro-Fit+. |
 | low | safety | 0 | `L-AGP-FILTER` | `-` | deferred (1) | DEFERRED: a different filter design may be adopted, so this is not being specified now.
@@ -31,22 +32,22 @@ Corrected scope: LCU_H10 does not build a discrete filter. The Airgap Sensors sh
 | low | safety | 0 | `L-PWR-BUCK` | `LM5013-Q1` | none | Carried over. A 100 V input rating implies VIN can be a high rail, which is why the LCU_H10 input voltage is still an open value (TMP/ARCH item). Non-synchronous means an external catch diode, already |
 | low | safety | 0 | `L-PWR-LDO` | `LT1963AEST-3.3` | none | Carried over. SOT-223 dissipates poorly; confirm the thermal margin once the SD card load is added. |
 | low | functional | 1 | `L-CAN` | `TJA1051T/3` | datasheet_missing (1) | LCU_H11 has a CAN transceiver but the firmware never instantiates FDCAN. H12 wires both MCUs as nodes. |
+| low | functional | 1 | `L-ESD-CAN` | `PESD1CAN,215` | datasheet_missing (1) | One per CAN node pair, at the connector. Nexperia PESD1CAN, kept from the VCU_H11 design. Pin 3 to ground, pins 1 and 2 to CAN_H and CAN_L. |
+| low | functional | 0 | `L-CAN-CHOKE` | `DLW43SH510XK2L` | none | New for the LCU: the LCU_H11 BOM carries DLW43SH110XK2L (11 uH), but that part filtered the DFSDM clock/data pairs, a path H12 drops. This is the VCU_H11 CAN choke, 51 uH, so the inductance changes wi |
 | low | functional | 0 | `L-ESD-ANALOG` | `82306050029` | none | Protection tier 2: two suppressors per airgap loop (a current loop is less exposed, but the cable runs beside the LPU power leads) and one per NTC line plus a series resistor. Tier 3 would be board-in |
-| low | functional | 0 | `L-ESD-CAN` | `SM712-02HTG` | none | Already in the LCU_H11 BOM and designed for RS-485/CAN transients. One per transceiver node. |
 | low | functional | 0 | `L-NTC-CONN` | `MOLEX-206832-0401` | none | Replaces every Nano-Fit on the board: 8 airgap, 2 bootloader, 2 brake chain, 4 corner NTC. Using one part number for all four functions simplifies both the BOM and the harness crimp tooling. |
 | low | functional | 0 | `L-PASSIVES` | `INHERITED` | none | The LCU_H11 BOM carries 49 passive and discrete lines, all in volume production with distributor stock above 5000 except a handful. They are not re-listed individually here; see bom/h11_baseline.json. |
 | low | auxiliary | 0 | `L-BOOT-CONN` | `MOLEX-206832-0401` | none | Nano-Fit to Micro-Fit+. Inherited function. |
 | low | auxiliary | 0 | `L-LED-HEALTH` | `VLMTG1300-GS08` | none | LED with a 1 kOhm series resistor from each FAULT line to ground. FAULT is active-low, so the LED is lit when the line is HIGH, which is the healthy state: a dark LED means that LPU is faulted or unpl |
 | low | auxiliary | 0 | `L-LED-LPU` | `VLMTG1300-GS08` | none | Green 0603 LED plus a 1 kOhm series resistor from each READY line to ground. Lit when that magnet is ready. Together with L-LED-HEALTH this gives two bits per LPU with no logic at all: both lit means  |
 | low | auxiliary | 0 | `L-SD-ESD` | `82306050029` | none | Würth WE-VE ULC array, already in the LCU_H11 BOM and used on the VCU_H11 SD sheet. |
-| low | auxiliary | 0 | `L-SD-SOCKET` | `MOLEX-216571-2002` | none | Taken from the VCU_H11 design after checking both candidates. Molex 216571-2002 has a real footprint and an embedded 3D STEP model (216571-2002-Footprint-1 / 216571-2002.stp) in the VCU design; the TE |
 
 ## Tally by risk
 
 | Risk | Lines |
 |---|---|
 | high | 3 |
-| medium | 4 |
+| medium | 5 |
 | low | 20 |
 
 ## Tally by impact
@@ -54,5 +55,5 @@ Corrected scope: LCU_H10 does not build a discrete filter. The Airgap Sensors sh
 | Impact | Lines |
 |---|---|
 | safety | 15 |
-| functional | 6 |
+| functional | 7 |
 | auxiliary | 6 |

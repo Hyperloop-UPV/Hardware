@@ -449,46 +449,6 @@
       "flags": [],
       "note": "Already qualified on the VCU_H11 SD and Ethernet sheets. Standardising on it avoids introducing a second protection part family."
     },
-    "MOLEX-216571-2002": {
-      "manufacturer": "Molex",
-      "description": "microSD card connector, push-push, 9 way, with detect switch",
-      "package": "SMT",
-      "lifecycle": "active",
-      "lifecycle_source": "Molex memory-card connector family, currently catalogued",
-      "verified_on": "2026-11-10",
-      "single_source": false,
-      "alternates": [
-        "TE 1939115-1 (rejected: no package data, flagged unavailable in the VCU vault)"
-      ],
-      "params": {
-        "card": "microSD",
-        "bus": "4-bit",
-        "detect": "yes",
-        "ejection": "push-push"
-      },
-      "flags": [],
-      "note": "Chosen over the TE part because its footprint and 3D model are already proven in the VCU_H11 design: 216571-2002-Footprint-1 with 216571-2002.stp embedded. Carry the footprint across verbatim rather than re-creating it."
-    },
-    "SM712-02HTG": {
-      "manufacturer": "Littelfuse",
-      "description": "Bidirectional asymmetric TVS array for RS-485 / CAN",
-      "package": "SOT-23",
-      "lifecycle": "active",
-      "lifecycle_source": "Littelfuse catalogue; already in the LCU_H11 BOM in volume production",
-      "verified_on": "2026-11-10",
-      "single_source": false,
-      "alternates": [
-        "Nexperia PESD1CAN",
-        "Bourns CDSOT23-T24CAN"
-      ],
-      "params": {
-        "v_working": 24,
-        "channels": 2,
-        "bidirectional": true
-      },
-      "flags": [],
-      "note": "Intended for exactly this: two data lines of a differential bus. One per CAN node."
-    },
     "VLMTG1300-GS08": {
       "manufacturer": "Vishay",
       "description": "Green LED, 0603, high brightness",
@@ -528,6 +488,82 @@
       "flags": [],
       "note": "Not used by the per-LPU indication, which is green on both signals. Kept because it is already in the LCU_H11 BOM driving the firmware-controlled board LEDs (led_fault and friends), which are inherited unchanged.",
       "library_only": true
+    },
+    "TE-1939115-1": {
+      "manufacturer": "TE Connectivity",
+      "description": "microSD card connector, push-push, 8 contacts plus detect, right angle SMD",
+      "package": "SMT right angle",
+      "lifecycle": "active",
+      "lifecycle_source": "Distributor listings (DigiKey, Mouser, Farnell) show it in stock and shipping; the VCU vault data saying unavailable is a vault-data problem, not a lifecycle statement",
+      "verified_on": "2026-11-10",
+      "single_source": true,
+      "alternates": [
+        "Other microSD push-push sockets exist but socket footprints are not interchangeable"
+      ],
+      "params": {
+        "card": "microSD",
+        "contacts": 8,
+        "detect": true,
+        "ejection": "push-push",
+        "mounting": "right angle SMD"
+      },
+      "flags": [
+        "single_source",
+        "datasheet_missing"
+      ],
+      "note": "This is the part the VCU_H11 design actually uses as the card socket. The earlier choice of Molex 216571-2002 was a misidentification: that part is a 2-position Micro-Fit+ vertical header (the 'connector power header 2 position 3 mm' on the same sheet), and reading its verified footprint and 3D model as evidence of the socket was wrong. No footprint is available for the TE part in the KiCad libraries, so it has to come from the TE drawing."
+    },
+    "PESD1CAN,215": {
+      "manufacturer": "Nexperia",
+      "description": "Dual bidirectional CAN bus ESD protection diode, SOT-23",
+      "package": "SOT-23",
+      "lifecycle": "active",
+      "lifecycle_source": "Nexperia catalogue part; already used on VCU_H11",
+      "verified_on": "2026-11-12",
+      "single_source": false,
+      "alternates": [
+        "SM712-02HTG (Littelfuse): same SOT-23 3-pin land, but asymmetric clamp (-7 V/+12 V) rather than symmetric 24 V, so it is a fallback not an equivalent"
+      ],
+      "params": {
+        "vrwm_v": 24,
+        "vbr_v": "25.4 to 30.3",
+        "cd_pf": "11 typ, 17 max",
+        "cd_matching": "0.1 %",
+        "vclamping_v": "40 at 1 A, 70 at 3 A",
+        "esd_kv": 23,
+        "channels": 2,
+        "bidirectional": true
+      },
+      "flags": [],
+      "note": "Kept from the VCU_H11 design by team decision. Pinout from the Nexperia datasheet: pin 1 = cathode 1, pin 2 = cathode 2, pin 3 = common cathode. The two protected lines go to pins 1 and 2 and pin 3 goes to ground. The device is bidirectional, so the KiCad generic symbol's A/C pin naming is cosmetic and must not be read as polarity. The 0.1 % capacitance matching between the two channels is what makes it suitable on a differential pair."
+    },
+    "DLW43SH510XK2L": {
+      "manufacturer": "Murata",
+      "description": "Wire-wound common-mode choke, 51 uH, 2-line, 1812, AEC-Q200",
+      "package": "1812 (4532 metric), 4.5 x 3.2 mm, 2.6 mm high",
+      "lifecycle": "active",
+      "lifecycle_source": "Murata DLW43SH_XK series reference specification, AEC-Q200; LCSC and distributors stock it",
+      "verified_on": "2026-11-12",
+      "single_source": false,
+      "alternates": [
+        "DLW43SH110XK2L (11 uH)",
+        "DLW43SH220XK2L (22 uH)",
+        "DLW43SH101XK2L (100 uH)"
+      ],
+      "params": {
+        "inductance_uh": "51 (-30%/+50%) at 1 MHz",
+        "i_rated_ma": 230,
+        "dcr_ohm_max": 1.0,
+        "v_rated_dc": 50,
+        "v_withstand_dc": 125,
+        "esd_kv": 25,
+        "lines": 2,
+        "shielded": false,
+        "winding": "wire wound",
+        "temp_c": "-40 to +125"
+      },
+      "flags": [],
+      "note": "CAN common-mode choke, kept from the VCU_H11 design. The three digits in the part number are INDUCTANCE in uH, not impedance: 110 = 11 uH, 220 = 22 uH, 510 = 51 uH, 101 = 100 uH. Murata supplies native KiCad symbol, footprint and STEP for this part, all now in the shared libraries, so the land pattern is the manufacturer's own. Open item: stray (non-coupled) inductance is not published and cannot be checked against NXP's 500 nH recommendation; low risk on a wire-wound bifilar part."
     }
   },
   "lines": [
@@ -688,11 +724,11 @@
       "block": "sd",
       "function": "microSD socket",
       "qty": 1,
-      "part": "MOLEX-216571-2002",
+      "part": "TE-1939115-1",
       "status": "new",
       "criticality": "auxiliary",
       "candidates": [],
-      "note": "Taken from the VCU_H11 design after checking both candidates. Molex 216571-2002 has a real footprint and an embedded 3D STEP model (216571-2002-Footprint-1 / 216571-2002.stp) in the VCU design; the TE 1939115-1 has no package data and is flagged Availability=Unavailable in the VCU vault. The verified footprint decides it."
+      "note": "Corrected: the VCU_H11 card socket is TE 1939115-1, not Molex 216571-2002. The Molex part is a 2-position Micro-Fit+ header that shares the SD sheet. The footprint still has to be built from the TE drawing, and TE blocks scripted downloads."
     },
     {
       "id": "L-SD-ESD",
@@ -806,10 +842,20 @@
       "block": "can",
       "function": "CAN bus protection",
       "qty": 2,
-      "part": "SM712-02HTG",
+      "part": "PESD1CAN,215",
       "status": "proposed",
       "criticality": "functional",
-      "note": "Already in the LCU_H11 BOM and designed for RS-485/CAN transients. One per transceiver node."
+      "note": "One per CAN node pair, at the connector. Nexperia PESD1CAN, kept from the VCU_H11 design. Pin 3 to ground, pins 1 and 2 to CAN_H and CAN_L."
+    },
+    {
+      "id": "L-CAN-CHOKE",
+      "block": "can",
+      "function": "CAN common-mode choke",
+      "qty": 1,
+      "part": "DLW43SH510XK2L",
+      "status": "new",
+      "criticality": "functional",
+      "note": "New for the LCU: the LCU_H11 BOM carries DLW43SH110XK2L (11 uH), but that part filtered the DFSDM clock/data pairs, a path H12 drops. This is the VCU_H11 CAN choke, 51 uH, so the inductance changes with the function."
     }
   ],
   "decisions": [
@@ -833,8 +879,8 @@
         "L-SD-SOCKET"
       ],
       "question": "TE 1939115-1 or Molex 216571-2002? Both appear in the VCU_H11 SD documentation.",
-      "recommendation": "Molex 216571-2002. Both parts appear in VCU_H11, but only the Molex one has a verified footprint and an embedded 3D model; the TE part has no package data in the VCU design and is marked unavailable in its vault.",
-      "answer": "Take the VCU part with the correct footprint: Molex 216571-2002."
+      "recommendation": "TE 1939115-1, the socket the VCU_H11 design actually uses. Corrected conclusion: the earlier pick was Molex 216571-2002, chosen because that part had a verified footprint and embedded 3D model in the VCU design. Both facts were true and irrelevant -- 216571-2002 is a 2-position Micro-Fit+ header, the power connector on the SD sheet, not the card socket.",
+      "answer": "TE 1939115-1. Confirmed against distributor listings: 'CONN MICRO SD CARD R/A SMD', 8 contacts plus detect, push-push."
     },
     {
       "id": "D-03",
@@ -912,7 +958,7 @@
       ]
     },
     "KSZ8041TLI": {
-      "file": null,
+      "file": "datasheets/KSZ8041TLI.pdf",
       "params": [
         "Supply Voltage",
         "RMII",
@@ -961,6 +1007,53 @@
         "IO-Link",
         "Linearity"
       ]
+    },
+    "MOLEX-206832-0401": {
+      "file": "datasheets/206832-series.pdf",
+      "params": [
+        "PCB layout",
+        "Pitch",
+        "Circuits"
+      ],
+      "note": "Two-page product datasheet for the 206832-1001 variant. It states the family and the 3.00 mm pitch but carries no recommended PCB layout, so it does not unblock the footprint."
+    },
+    "TE-1939115-1": {
+      "file": null,
+      "params": [
+        "PCB layout",
+        "Contacts",
+        "Card type"
+      ]
+    },
+    "82306050029": {
+      "file": "datasheets/82306050029.pdf",
+      "params": [
+        "Working voltage",
+        "Clamping",
+        "Capacitance",
+        "channels"
+      ]
+    },
+    "PESD1CAN,215": {
+      "file": null,
+      "params": [
+        "VRWM",
+        "VBR",
+        "Cd",
+        "clamping voltage",
+        "pinning"
+      ],
+      "note": "Nexperia blocks scripted downloads; the pinout was read from the datasheet text via search."
+    },
+    "DLW43SH510XK2L": {
+      "file": "datasheets/DLW43SH510XK2L.pdf",
+      "params": [
+        "Common Mode Inductance",
+        "Rated Current",
+        "DC Resistance",
+        "dimensions"
+      ],
+      "note": "Murata product data sheet (3 pages, typical specifications). Does NOT publish stray inductance."
     }
   }
 }

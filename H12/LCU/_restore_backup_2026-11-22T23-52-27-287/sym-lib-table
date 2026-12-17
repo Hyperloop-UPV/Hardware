@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "hyperloop-symbols")(type "KiCad")(uri "${KIPRJMOD}/../../libraries/symbols/hyperloop.kicad_sym")(options "")(descr "Shared HL UPV symbols"))
+  (lib (name "imported")(type "KiCad")(uri "${KIPRJMOD}/../../libraries/symbols/imported.kicad_sym")(options "")(descr "Vendor-imported symbols (Würth jack, Microchip PHY), pin numbers/types normalised"))
+)

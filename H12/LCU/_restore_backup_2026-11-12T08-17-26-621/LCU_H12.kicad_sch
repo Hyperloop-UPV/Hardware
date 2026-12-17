@@ -1,0 +1,484 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "0cba5300-a95f-4d8f-a447-e8105831fa88")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 88.9 44.45)
+		(size 50.8 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 0 0 255 1)
+		)
+		(uuid "1a974c04-a943-4f95-b396-d52a313d727f")
+		(property "Sheetname" "Slave"
+			(at 88.9 43.7384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "slave.kicad_sch"
+			(at 88.9 95.8346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "LCU_H12"
+				(path "/0cba5300-a95f-4d8f-a447-e8105831fa88"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 152.4 82.55)
+		(size 12.7 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 255 255 0 1)
+		)
+		(uuid "2e4c8bf1-38ee-4000-a64b-501d09484697")
+		(property "Sheetname" "Info Leds"
+			(at 152.4 81.8384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "leds.kicad_sch"
+			(at 152.4 121.2346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "LCU_H12"
+				(path "/0cba5300-a95f-4d8f-a447-e8105831fa88"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 50.8 139.7)
+		(size 25.4 19.05)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 132 132 132 1)
+		)
+		(uuid "313dace5-14b7-4824-bdf0-dbbd53ebee38")
+		(property "Sheetname" "Ethernet Interface"
+			(at 50.8 138.9884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ethernet.kicad_sch"
+			(at 50.8 159.3346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "LCU_H12"
+				(path "/0cba5300-a95f-4d8f-a447-e8105831fa88"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 152.4 44.45)
+		(size 12.7 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 255 0 0 1)
+		)
+		(uuid "43751d32-f749-4dff-999f-8339bd6fda35")
+		(property "Sheetname" "Aux Temperature"
+			(at 152.4 43.7384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "aux_temp.kicad_sch"
+			(at 152.4 70.4346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "LCU_H12"
+				(path "/0cba5300-a95f-4d8f-a447-e8105831fa88"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 177.8 19.05)
+		(size 38.1 139.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 255 153 0 1)
+		)
+		(uuid "754201cb-e2df-41bc-9b0d-086c90582c94")
+		(property "Sheetname" "LPU Bank"
+			(at 177.8 18.3384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "lpus.kicad_sch"
+			(at 177.8 159.3346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "LCU_H12"
+				(path "/0cba5300-a95f-4d8f-a447-e8105831fa88"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 152.4 19.05)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 0 255 255 1)
+		)
+		(uuid "83c6e828-d47f-4815-b6e4-d33d5a8d3362")
+		(property "Sheetname" "Brake Safety Override"
+			(at 152.4 18.3384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "brakes.kicad_sch"
+			(at 152.4 32.3346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "LCU_H12"
+				(path "/0cba5300-a95f-4d8f-a447-e8105831fa88"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 50.8 69.85)
+		(size 25.4 63.5)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 194 194 194 1)
+		)
+		(uuid "a580829c-4f40-4a86-8c53-a352920f6feb")
+		(property "Sheetname" "Can Bus Interface"
+			(at 50.8 69.1384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "can.kicad_sch"
+			(at 50.8 133.9346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "LCU_H12"
+				(path "/0cba5300-a95f-4d8f-a447-e8105831fa88"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 88.9 171.45)
+		(size 50.8 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 0 255 0 1)
+		)
+		(uuid "dcd733ef-752f-4be2-8c3d-461a1e8ead78")
+		(property "Sheetname" "SD Card"
+			(at 88.9 170.7384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sd.kicad_sch"
+			(at 88.9 184.7346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "LCU_H12"
+				(path "/0cba5300-a95f-4d8f-a447-e8105831fa88"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 88.9 107.95)
+		(size 50.8 50.8)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 0 0 255 1)
+		)
+		(uuid "e875e73e-73a6-4d23-8fbd-58b227a2a467")
+		(property "Sheetname" "Master"
+			(at 88.9 107.2384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "master.kicad_sch"
+			(at 88.9 159.3346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "LCU_H12"
+				(path "/0cba5300-a95f-4d8f-a447-e8105831fa88"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 88.9 19.05)
+		(size 50.8 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+			(color 0 0 0 1)
+		)
+		(fill
+			(color 132 0 132 1)
+		)
+		(uuid "f799ac18-963a-44f1-b286-eb3034011c7d")
+		(property "Sheetname" "Airgap Bank"
+			(at 88.9 18.3384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "airgaps.kicad_sch"
+			(at 88.9 32.3346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "LCU_H12"
+				(path "/0cba5300-a95f-4d8f-a447-e8105831fa88"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,107 @@
+(version 1)
+
+# ==============================================================================
+# LCU_H12 — Eurocircuits design rules
+#
+# Verified 2026-11-15 against:
+#   https://www.eurocircuits.com/services/standard-pool/
+#   https://www.eurocircuits.com/services/defined-impedance-pool/
+#
+# These are the *manufacturing floor* baked into DRC: "the fab cannot build
+# anything tighter than this". They are NOT the design intent — the board works
+# at 0.20 mm track / 0.20 mm clearance via the net classes, and 0.20/0.20 for
+# the 120 ohm CAN pair. Where a net class asks for more than a rule below, the
+# stricter value wins, so this file can never loosen the design.
+#
+# Eurocircuits capability, 6-layer pooling ("standard" and "defined impedance"):
+#   min track / spacing      0.100 mm  (0.090 mm non-pooling)
+#   min finished hole        PTH 0.100 / NPTH 0.200 mm
+#   min outer PTH pad        hole + 0.300 mm   (annular 0.150)
+#   min inner PTH pad        hole + 0.350 mm   (annular 0.175)  <- binding
+#   copper to board edge     outer 0.250 mm / inner 0.400 mm (routed)
+#   hole to hole             0.250 mm
+#   buidup                   1.550 mm fixed, 18 or 35 um copper, Tg150 material
+#   finishes                 ENIG, LF HAL, IM Ag pooling
+#   max board                500 x 425 mm
+#
+# ------------------------------------------------------------------------------
+# Syntax rules that cost real debugging time — KiCad fails SILENTLY, discarding
+# the ENTIRE file (with no warning anywhere) if any single rule is malformed:
+#
+#   1. `(version 1)` is mandatory.
+#   2. A layer clause takes exactly ONE layer name, or a wildcard.
+#      VALID   (layer "F.Cu")   (layer "In1.Cu")   (layer "*.Cu")  (layer "*.SilkS")
+#      INVALID (layer "F.Cu" "B.Cu")  (layer "F&B.Cu")  (layer "F.Cu") (layer "B.Cu")
+#      -> one bad layer clause silently kills every other rule in this file.
+#
+# So inner-layer limits are written as one rule per layer. Whenever this file is
+# edited, re-prove that it parses: any single rule firing proves the whole file
+# loaded (see docs/phase2/design-rules.md for the two-minute test).
+# ------------------------------------------------------------------------------
+
+# --- copper pattern -----------------------------------------------------------
+
+(rule "EC-01 min track width"
+	(constraint track_width (min 0.1mm))
+	(condition "A.type == 'track'"))
+
+(rule "EC-02 min copper spacing"
+	(constraint clearance (min 0.1mm)))
+
+# --- copper to board edge (outer 0.250, inner 0.400) --------------------------
+
+(rule "EC-03 copper to edge, all copper"
+	(constraint edge_clearance (min 0.25mm))
+	(layer "*.Cu"))
+
+(rule "EC-03b copper to edge, In1"
+	(constraint edge_clearance (min 0.4mm))
+	(layer "In1.Cu"))
+
+(rule "EC-03c copper to edge, In2"
+	(constraint edge_clearance (min 0.4mm))
+	(layer "In2.Cu"))
+
+(rule "EC-03d copper to edge, In3"
+	(constraint edge_clearance (min 0.4mm))
+	(layer "In3.Cu"))
+
+(rule "EC-03e copper to edge, In4"
+	(constraint edge_clearance (min 0.4mm))
+	(layer "In4.Cu"))
+
+# --- drills, pads, vias -------------------------------------------------------
+#
+# Eurocircuits size PTH pads from the *finished hole* and allow less on the outer
+# layers than on the inner ones (0.300 vs 0.350). The rules below use the inner
+# figure (annular 0.175) on all layers, which is identical to satisfying both,
+# and is the only correct option: KiCad evaluates `annular_width` for vias on the
+# outer layers only, so an inner-layer-scoped annular rule can never fire.
+#
+# Consequence for the layout: every via is 0.65 mm on a 0.30 mm drill, not the
+# usual 0.60.
+
+(rule "EC-04 min hole size"
+	(constraint hole_size (min 0.1mm)))
+
+(rule "EC-05 min via pad diameter"
+	(constraint via_diameter (min 0.4mm))
+	(condition "A.type == 'via'"))
+
+(rule "EC-06 via annular ring"
+	(constraint annular_width (min 0.175mm))
+	(condition "A.type == 'via'"))
+
+(rule "EC-07 plated pad annular ring"
+	(constraint annular_width (min 0.175mm))
+	(condition "A.type == 'pad' && A.pad_type == 'thru_hole'"))
+
+(rule "EC-08 min hole to hole"
+	(constraint hole_to_hole (min 0.25mm)))
+
+# --- silkscreen ---------------------------------------------------------------
+
+(rule "EC-09 min silk line width"
+	(constraint text_thickness (min 0.1mm))
+	(layer "*.SilkS")
+	(condition "A.type == 'text' || A.type == 'graphic'"))

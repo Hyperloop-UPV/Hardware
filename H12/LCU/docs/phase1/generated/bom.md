@@ -36,7 +36,8 @@ Risk is a per-part additive score; `Priority` additionally reflects the impact o
 | ID | Function | Qty | Part | Status | Lifecycle | Risk |
 |---|---|---|---|---|---|---|
 | `L-CAN` | CAN transceiver, one per MCU | 2 | `TJA1051T/3` | changed | active | low |
-| `L-ESD-CAN` | CAN bus protection | 2 | `SM712-02HTG` | proposed | active | low |
+| `L-CAN-CHOKE` | CAN common-mode choke | 1 | `DLW43SH510XK2L` | new | active | low |
+| `L-ESD-CAN` | CAN bus protection | 2 | `PESD1CAN,215` | proposed | active | low |
 
 ## `eth`
 
@@ -114,7 +115,7 @@ Risk is a per-part additive score; `Priority` additionally reflects the impact o
 | ID | Function | Qty | Part | Status | Lifecycle | Risk |
 |---|---|---|---|---|---|---|
 | `L-SD-ESD` | SD interface ESD protection | 1 | `82306050029` | carry | active | low |
-| `L-SD-SOCKET` | microSD socket | 1 | `MOLEX-216571-2002` | new | active | low |
+| `L-SD-SOCKET` | microSD socket | 1 | `TE-1939115-1` | new | active | medium |
 
 ## Line notes
 
@@ -130,7 +131,7 @@ Knock-on that has to be carried with the deferral: because the analog rail moves
 - **`L-AGP-CONN`** — Nano-Fit to Micro-Fit+.
 - **`L-NTC-EXC`** — Values depend on the NTC part, which is the same device as LPU_H11 (Q-15). The 220 ohm / 10 nF values are inherited and only need re-checking against the chosen pull-up.
 - **`L-BOOT-CONN`** — Nano-Fit to Micro-Fit+. Inherited function.
-- **`L-SD-SOCKET`** — Taken from the VCU_H11 design after checking both candidates. Molex 216571-2002 has a real footprint and an embedded 3D STEP model (216571-2002-Footprint-1 / 216571-2002.stp) in the VCU design; the TE 1939115-1 has no package data and is flagged Availability=Unavailable in the VCU vault. The verified footprint decides it.
+- **`L-SD-SOCKET`** — Corrected: the VCU_H11 card socket is TE 1939115-1, not Molex 216571-2002. The Molex part is a 2-position Micro-Fit+ header that shares the SD sheet. The footprint still has to be built from the TE drawing, and TE blocks scripted downloads.
 - **`L-SD-ESD`** — Würth WE-VE ULC array, already in the LCU_H11 BOM and used on the VCU_H11 SD sheet.
 - **`L-LED-LPU`** — Green 0603 LED plus a 1 kOhm series resistor from each READY line to ground. Lit when that magnet is ready. Together with L-LED-HEALTH this gives two bits per LPU with no logic at all: both lit means levitating, READY dark with FAULT lit means healthy but idle, both dark means faulted or unplugged. Optional and DNP-able. Parts already in the LCU_H11 BOM.
 - **`L-LED-HEALTH`** — LED with a 1 kOhm series resistor from each FAULT line to ground. FAULT is active-low, so the LED is lit when the line is HIGH, which is the healthy state: a dark LED means that LPU is faulted or unplugged. Same topology as the READY LED, one resistor each, no inversion, no gate, no transistor.
@@ -139,4 +140,5 @@ Knock-on that has to be carried with the deferral: because the analog rail moves
 - **`L-ESD-LPU`** — Protection tier 1: the 50 lines that leave the board on the LPU connectors -- 20 PWM, 10 RESET, 10 READY, 10 FAULT. One WE-VE ULC per line at the connector plus the series resistor already required on the status lines. Absent in LCU_H10 and LCU_H11, so this is an addition, not a swap.
 - **`L-RST-DRV`** — One gate: brake_fault AND the MCU enable, into the five package enable pins. RESET is active-low and buffered, so the override cannot act on the reset net; it releases the bank and the pull-downs assert every reset. Firmware must drive the RESET buffer inputs LOW before asserting the enable, otherwise the first enabled instant drives indeterminate levels.
 - **`L-PASSIVES`** — The LCU_H11 BOM carries 49 passive and discrete lines, all in volume production with distributor stock above 5000 except a handful. They are not re-listed individually here; see bom/h11_baseline.json. Re-verify prices at order time, not now.
-- **`L-ESD-CAN`** — Already in the LCU_H11 BOM and designed for RS-485/CAN transients. One per transceiver node.
+- **`L-ESD-CAN`** — One per CAN node pair, at the connector. Nexperia PESD1CAN, kept from the VCU_H11 design. Pin 3 to ground, pins 1 and 2 to CAN_H and CAN_L.
+- **`L-CAN-CHOKE`** — New for the LCU: the LCU_H11 BOM carries DLW43SH110XK2L (11 uH), but that part filtered the DFSDM clock/data pairs, a path H12 drops. This is the VCU_H11 CAN choke, 51 uH, so the inductance changes with the function.
